@@ -1,0 +1,1206 @@
+{
+  "delta": 0.1,
+  "calib_docs": 200,
+  "eval_docs": 98,
+  "repeats": 500,
+  "seed_0": {
+    "pool_error_rate": 0.18120805369127516,
+    "score_fit_error_rate": 0.2,
+    "ranking": {
+      "min_field_prob": {
+        "aurc": 0.04136749763615248,
+        "ci": [
+          0.023988827069739177,
+          0.06302039860703011
+        ],
+        "minus_min_field_prob_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "fusion": {
+        "aurc": 0.04704240921236725,
+        "ci": [
+          0.02509986536096233,
+          0.07493498004560512
+        ],
+        "minus_min_field_prob_ci": [
+          -0.0128647993745137,
+          0.02479389952245302
+        ]
+      },
+      "boosted": {
+        "aurc": 0.031123645218844836,
+        "ci": [
+          0.018164488080202656,
+          0.049354185799028956
+        ],
+        "minus_min_field_prob_ci": [
+          -0.022759951157966526,
+          2.1946707274605026e-05
+        ]
+      },
+      "without_arithmetic": {
+        "aurc": 0.049168344894941964,
+        "ci": [
+          0.027404922145541185,
+          0.07462528986801295
+        ],
+        "minus_min_field_prob_ci": [
+          -0.007653897603742188,
+          0.025008537631031922
+        ]
+      },
+      "without_ocr": {
+        "aurc": 0.04699809903355838,
+        "ci": [
+          0.025377450771566293,
+          0.07300514324956515
+        ],
+        "minus_min_field_prob_ci": [
+          -0.012596070346450418,
+          0.024627933238540824
+        ]
+      },
+      "without_model": {
+        "aurc": 0.06019532540075087,
+        "ci": [
+          0.029930790648317464,
+          0.09652021001807858
+        ],
+        "minus_min_field_prob_ci": [
+          -0.005709105552111355,
+          0.047226431005680386
+        ]
+      },
+      "without_rules": {
+        "aurc": 0.04613644164190468,
+        "ci": [
+          0.023908919123074825,
+          0.07346105882725111
+        ],
+        "minus_min_field_prob_ci": [
+          -0.014604264081408053,
+          0.023954480009309023
+        ]
+      },
+      "without_structure": {
+        "aurc": 0.05891407635606679,
+        "ci": [
+          0.03295201657127507,
+          0.09098963903279265
+        ],
+        "minus_min_field_prob_ci": [
+          -0.003516430249881062,
+          0.040288529741584
+        ]
+      }
+    },
+    "fusion_weights": {
+      "min_field_prob": 0.16814143470760473,
+      "total_prob": 0.2362030935291658,
+      "competing_total": -0.14347406152588316,
+      "possible_missed_field": -0.3328628934149666,
+      "min_field_ocr_conf": -0.32082443641674724,
+      "mean_ocr_conf": 0.25650504039301864,
+      "sum_check": 0.7440785244121609,
+      "cash_check": 0.482613803307967,
+      "items_check": 0.6396937557075651,
+      "rules_agree": 0.6966392293817395,
+      "conflicting_values": -0.7130500673291063,
+      "fields_found": 0.1753966848364897
+    },
+    "resplits": [
+      {
+        "alpha": 0.02,
+        "rule": "fixed_0.95",
+        "coverage": 0.5526938775510205,
+        "coverage_sd": 0.03965845436871502,
+        "risk": 0.029670844934032246,
+        "splits_over_alpha": 0.554,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.298734693877551,
+        "coverage_sd": 0.20967831612153376,
+        "risk": 0.026601091058153257,
+        "splits_over_alpha": 0.504,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.07618367346938776,
+        "coverage_sd": 0.15981456742117303,
+        "risk": 0.013413365499210577,
+        "splits_over_alpha": 0.232,
+        "splits_accepting_nothing": 0.768
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.00426530612244898,
+        "coverage_sd": 0.054900686526592836,
+        "risk": 0.0005457556935817805,
+        "splits_over_alpha": 0.006,
+        "splits_accepting_nothing": 0.994
+      },
+      {
+        "alpha": 0.05,
+        "rule": "fixed_0.95",
+        "coverage": 0.5526938775510205,
+        "coverage_sd": 0.03965845436871502,
+        "risk": 0.029670844934032246,
+        "splits_over_alpha": 0.202,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.7728163265306123,
+        "coverage_sd": 0.046544824181203454,
+        "risk": 0.05176290947337067,
+        "splits_over_alpha": 0.456,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.7391836734693878,
+        "coverage_sd": 0.0925833595594008,
+        "risk": 0.04624438920189354,
+        "splits_over_alpha": 0.43,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.08357142857142859,
+        "coverage_sd": 0.1355223055206325,
+        "risk": 0.015772175937535708,
+        "splits_over_alpha": 0.088,
+        "splits_accepting_nothing": 0.698
+      },
+      {
+        "alpha": 0.1,
+        "rule": "fixed_0.95",
+        "coverage": 0.5526938775510205,
+        "coverage_sd": 0.03965845436871502,
+        "risk": 0.029670844934032246,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8922448979591836,
+        "coverage_sd": 0.03065031646180287,
+        "risk": 0.09914368166724807,
+        "splits_over_alpha": 0.462,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8848367346938776,
+        "coverage_sd": 0.03149113174517953,
+        "risk": 0.09391647235982803,
+        "splits_over_alpha": 0.41,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.21624489795918367,
+        "coverage_sd": 0.3470808736610356,
+        "risk": 0.02318075283057745,
+        "splits_over_alpha": 0.082,
+        "splits_accepting_nothing": 0.686
+      },
+      {
+        "alpha": 0.15,
+        "rule": "fixed_0.95",
+        "coverage": 0.5526938775510205,
+        "coverage_sd": 0.03965845436871502,
+        "risk": 0.029670844934032246,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9498571428571428,
+        "coverage_sd": 0.0230409067079444,
+        "risk": 0.1443463911879969,
+        "splits_over_alpha": 0.446,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9455306122448981,
+        "coverage_sd": 0.022989222978992613,
+        "risk": 0.140688861238648,
+        "splits_over_alpha": 0.404,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.2889387755102041,
+        "coverage_sd": 0.42383487350618043,
+        "risk": 0.039671260095016134,
+        "splits_over_alpha": 0.078,
+        "splits_accepting_nothing": 0.622
+      }
+    ],
+    "resplits_min_field_prob": [
+      {
+        "alpha": 0.02,
+        "rule": "fixed_0.95",
+        "coverage": 0.7018367346938776,
+        "coverage_sd": 0.03744717228581151,
+        "risk": 0.03236549511640726,
+        "splits_over_alpha": 0.704,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.35520408163265305,
+        "coverage_sd": 0.17583557287433804,
+        "risk": 0.02676006171955686,
+        "splits_over_alpha": 0.57,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.10169387755102043,
+        "coverage_sd": 0.16461079638260148,
+        "risk": 0.012587308595542352,
+        "splits_over_alpha": 0.202,
+        "splits_accepting_nothing": 0.634
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0025102040816326536,
+        "coverage_sd": 0.039622179620353484,
+        "risk": 0.00032539682539682536,
+        "splits_over_alpha": 0.004,
+        "splits_accepting_nothing": 0.996
+      },
+      {
+        "alpha": 0.05,
+        "rule": "fixed_0.95",
+        "coverage": 0.7018367346938776,
+        "coverage_sd": 0.03744717228581151,
+        "risk": 0.03236549511640726,
+        "splits_over_alpha": 0.164,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.7777142857142858,
+        "coverage_sd": 0.048912947857783794,
+        "risk": 0.05050151403140186,
+        "splits_over_alpha": 0.45,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.7454285714285713,
+        "coverage_sd": 0.07564060444782827,
+        "risk": 0.04498739518830766,
+        "splits_over_alpha": 0.382,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.17873469387755103,
+        "coverage_sd": 0.13626852609339082,
+        "risk": 0.014168298845974,
+        "splits_over_alpha": 0.12,
+        "splits_accepting_nothing": 0.26
+      },
+      {
+        "alpha": 0.1,
+        "rule": "fixed_0.95",
+        "coverage": 0.7018367346938776,
+        "coverage_sd": 0.03744717228581151,
+        "risk": 0.03236549511640726,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8738163265306123,
+        "coverage_sd": 0.033935351478460926,
+        "risk": 0.09832589431771764,
+        "splits_over_alpha": 0.422,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8662857142857142,
+        "coverage_sd": 0.034478901793531115,
+        "risk": 0.09325224110564247,
+        "splits_over_alpha": 0.4,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.5865102040816327,
+        "coverage_sd": 0.28375228607019626,
+        "risk": 0.04517533210818197,
+        "splits_over_alpha": 0.118,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "fixed_0.95",
+        "coverage": 0.7018367346938776,
+        "coverage_sd": 0.03744717228581151,
+        "risk": 0.03236549511640726,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.945734693877551,
+        "coverage_sd": 0.028058211341010476,
+        "risk": 0.14523122677694358,
+        "splits_over_alpha": 0.47,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9405510204081634,
+        "coverage_sd": 0.028817677889340376,
+        "risk": 0.14203410731124358,
+        "splits_over_alpha": 0.464,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.8928367346938776,
+        "coverage_sd": 0.03273267717336063,
+        "risk": 0.11123783449615979,
+        "splits_over_alpha": 0.2,
+        "splits_accepting_nothing": 0.0
+      }
+    ]
+  },
+  "seed_1": {
+    "pool_error_rate": 0.18791946308724833,
+    "score_fit_error_rate": 0.17,
+    "ranking": {
+      "min_field_prob": {
+        "aurc": 0.06571267138864363,
+        "ci": [
+          0.029809935276449116,
+          0.10937097689100493
+        ],
+        "minus_min_field_prob_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "fusion": {
+        "aurc": 0.05568017210255347,
+        "ci": [
+          0.029742217513193805,
+          0.08927341748461601
+        ],
+        "minus_min_field_prob_ci": [
+          -0.036424383346978804,
+          0.017694640007057727
+        ]
+      },
+      "boosted": {
+        "aurc": 0.0404239887671623,
+        "ci": [
+          0.022703743763068218,
+          0.0738987155836537
+        ],
+        "minus_min_field_prob_ci": [
+          -0.043618015600651386,
+          -0.0020295679913601454
+        ]
+      },
+      "without_arithmetic": {
+        "aurc": 0.04905837521537559,
+        "ci": [
+          0.02976718670404563,
+          0.07416497832140094
+        ],
+        "minus_min_field_prob_ci": [
+          -0.04662183278809431,
+          0.010911786440160116
+        ]
+      },
+      "without_ocr": {
+        "aurc": 0.049959924080293476,
+        "ci": [
+          0.02833771274028966,
+          0.07816998509835424
+        ],
+        "minus_min_field_prob_ci": [
+          -0.0439928121616403,
+          0.012608032816677304
+        ]
+      },
+      "without_model": {
+        "aurc": 0.06242128366356995,
+        "ci": [
+          0.03209887057473238,
+          0.10068987083680525
+        ],
+        "minus_min_field_prob_ci": [
+          -0.031751290795903685,
+          0.027553993835149698
+        ]
+      },
+      "without_rules": {
+        "aurc": 0.05292770515230295,
+        "ci": [
+          0.028301698554175695,
+          0.08418755816909261
+        ],
+        "minus_min_field_prob_ci": [
+          -0.04433476663708897,
+          0.02030460692967336
+        ]
+      },
+      "without_structure": {
+        "aurc": 0.06071139992642316,
+        "ci": [
+          0.03404143788958571,
+          0.09450998090842953
+        ],
+        "minus_min_field_prob_ci": [
+          -0.031461655292402704,
+          0.022953125054582278
+        ]
+      }
+    },
+    "fusion_weights": {
+      "min_field_prob": 0.2828648080613147,
+      "total_prob": 0.17443894480821404,
+      "competing_total": -0.14949462397677443,
+      "possible_missed_field": -0.08650683937901227,
+      "min_field_ocr_conf": -0.4949103191641862,
+      "mean_ocr_conf": 0.4242563473516153,
+      "sum_check": 1.2050188859009427,
+      "cash_check": 0.2927016478771485,
+      "items_check": 0.9091789962251058,
+      "rules_agree": 0.7860210684767116,
+      "conflicting_values": -0.5197127679103961,
+      "fields_found": 0.05070089006501037
+    },
+    "resplits": [
+      {
+        "alpha": 0.02,
+        "rule": "fixed_0.95",
+        "coverage": 0.6140204081632653,
+        "coverage_sd": 0.04016278309815056,
+        "risk": 0.026432604775764253,
+        "splits_over_alpha": 0.506,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.18416326530612248,
+        "coverage_sd": 0.2572630299044187,
+        "risk": 0.027394778216446092,
+        "splits_over_alpha": 0.384,
+        "splits_accepting_nothing": 0.002
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.04226530612244898,
+        "coverage_sd": 0.1675029872236999,
+        "risk": 0.0042413750191476664,
+        "splits_over_alpha": 0.06,
+        "splits_accepting_nothing": 0.94
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.002755102040816326,
+        "coverage_sd": 0.04347597439798477,
+        "risk": 0.00032616330114135206,
+        "splits_over_alpha": 0.004,
+        "splits_accepting_nothing": 0.996
+      },
+      {
+        "alpha": 0.05,
+        "rule": "fixed_0.95",
+        "coverage": 0.6140204081632653,
+        "coverage_sd": 0.04016278309815056,
+        "risk": 0.026432604775764253,
+        "splits_over_alpha": 0.112,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.7587959183673469,
+        "coverage_sd": 0.04151814484680402,
+        "risk": 0.048771008827391556,
+        "splits_over_alpha": 0.458,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.742061224489796,
+        "coverage_sd": 0.046797386877640866,
+        "risk": 0.043730524726114786,
+        "splits_over_alpha": 0.36,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.015081632653061224,
+        "coverage_sd": 0.10564724649217601,
+        "risk": 0.0015644158442923637,
+        "splits_over_alpha": 0.02,
+        "splits_accepting_nothing": 0.98
+      },
+      {
+        "alpha": 0.1,
+        "rule": "fixed_0.95",
+        "coverage": 0.6140204081632653,
+        "coverage_sd": 0.04016278309815056,
+        "risk": 0.026432604775764253,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.866673469387755,
+        "coverage_sd": 0.03678800553310422,
+        "risk": 0.09946005225411898,
+        "splits_over_alpha": 0.478,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8560408163265306,
+        "coverage_sd": 0.039150091902318905,
+        "risk": 0.0951465263613395,
+        "splits_over_alpha": 0.432,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.07414285714285714,
+        "coverage_sd": 0.16608760979509246,
+        "risk": 0.027959807459378105,
+        "splits_over_alpha": 0.094,
+        "splits_accepting_nothing": 0.688
+      },
+      {
+        "alpha": 0.15,
+        "rule": "fixed_0.95",
+        "coverage": 0.6140204081632653,
+        "coverage_sd": 0.04016278309815056,
+        "risk": 0.026432604775764253,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.939204081632653,
+        "coverage_sd": 0.030028856037464753,
+        "risk": 0.14720021934697086,
+        "splits_over_alpha": 0.494,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9320816326530613,
+        "coverage_sd": 0.030079832693359097,
+        "risk": 0.1421807265648651,
+        "splits_over_alpha": 0.446,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.21563265306122448,
+        "coverage_sd": 0.3676974767418623,
+        "risk": 0.03448425492751156,
+        "splits_over_alpha": 0.066,
+        "splits_accepting_nothing": 0.686
+      }
+    ],
+    "resplits_min_field_prob": [
+      {
+        "alpha": 0.02,
+        "rule": "fixed_0.95",
+        "coverage": 0.7258775510204082,
+        "coverage_sd": 0.03664033231999655,
+        "risk": 0.040270374197433026,
+        "splits_over_alpha": 0.832,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.14048979591836736,
+        "coverage_sd": 0.20228241996296284,
+        "risk": 0.02805871735316966,
+        "splits_over_alpha": 0.404,
+        "splits_accepting_nothing": 0.596
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.01930612244897959,
+        "coverage_sd": 0.08780274928596538,
+        "risk": 0.005024426911194579,
+        "splits_over_alpha": 0.052,
+        "splits_accepting_nothing": 0.948
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_sd": 0.0,
+        "risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "fixed_0.95",
+        "coverage": 0.7258775510204082,
+        "coverage_sd": 0.03664033231999655,
+        "risk": 0.040270374197433026,
+        "splits_over_alpha": 0.328,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.734204081632653,
+        "coverage_sd": 0.10044139154847095,
+        "risk": 0.05020065189415792,
+        "splits_over_alpha": 0.468,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.6066734693877551,
+        "coverage_sd": 0.2721472540067055,
+        "risk": 0.04493148366058216,
+        "splits_over_alpha": 0.398,
+        "splits_accepting_nothing": 0.144
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.02210204081632653,
+        "coverage_sd": 0.08094766435696572,
+        "risk": 0.007775413792676816,
+        "splits_over_alpha": 0.078,
+        "splits_accepting_nothing": 0.922
+      },
+      {
+        "alpha": 0.1,
+        "rule": "fixed_0.95",
+        "coverage": 0.7258775510204082,
+        "coverage_sd": 0.03664033231999655,
+        "risk": 0.040270374197433026,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8592857142857142,
+        "coverage_sd": 0.036584016374105334,
+        "risk": 0.09889948751676395,
+        "splits_over_alpha": 0.424,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8504897959183673,
+        "coverage_sd": 0.036568353551480214,
+        "risk": 0.09379392385813873,
+        "splits_over_alpha": 0.384,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.13132653061224492,
+        "coverage_sd": 0.26647566002249273,
+        "risk": 0.024615052484250943,
+        "splits_over_alpha": 0.05,
+        "splits_accepting_nothing": 0.686
+      },
+      {
+        "alpha": 0.15,
+        "rule": "fixed_0.95",
+        "coverage": 0.7258775510204082,
+        "coverage_sd": 0.03664033231999655,
+        "risk": 0.040270374197433026,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9378775510204082,
+        "coverage_sd": 0.0297151827628667,
+        "risk": 0.1473411266564817,
+        "splits_over_alpha": 0.462,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9298571428571429,
+        "coverage_sd": 0.03151413610869284,
+        "risk": 0.14240253290220223,
+        "splits_over_alpha": 0.42,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.275734693877551,
+        "coverage_sd": 0.4101408109393661,
+        "risk": 0.039696824498003803,
+        "splits_over_alpha": 0.088,
+        "splits_accepting_nothing": 0.686
+      }
+    ]
+  },
+  "seed_2": {
+    "pool_error_rate": 0.174496644295302,
+    "score_fit_error_rate": 0.13,
+    "ranking": {
+      "min_field_prob": {
+        "aurc": 0.05641016022067176,
+        "ci": [
+          0.029020518435762744,
+          0.0961976809153617
+        ],
+        "minus_min_field_prob_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "fusion": {
+        "aurc": 0.05342303763987382,
+        "ci": [
+          0.02739488627309341,
+          0.08698164536482555
+        ],
+        "minus_min_field_prob_ci": [
+          -0.04014924538425731,
+          0.029853158395261314
+        ]
+      },
+      "boosted": {
+        "aurc": 0.061484448430574296,
+        "ci": [
+          0.03577870071495187,
+          0.09651178718594533
+        ],
+        "minus_min_field_prob_ci": [
+          -0.030664453639231197,
+          0.03766511925520963
+        ]
+      },
+      "without_arithmetic": {
+        "aurc": 0.049729473332793594,
+        "ci": [
+          0.029054893372762337,
+          0.0752228736608052
+        ],
+        "minus_min_field_prob_ci": [
+          -0.0394760580291143,
+          0.017920243681619073
+        ]
+      },
+      "without_ocr": {
+        "aurc": 0.06593198704377687,
+        "ci": [
+          0.026905519060997578,
+          0.11061427795531524
+        ],
+        "minus_min_field_prob_ci": [
+          -0.03759601062543433,
+          0.054802372828638445
+        ]
+      },
+      "without_model": {
+        "aurc": 0.057401963518184065,
+        "ci": [
+          0.028829482380832362,
+          0.09314200139863195
+        ],
+        "minus_min_field_prob_ci": [
+          -0.037222335843738644,
+          0.03609046685996851
+        ]
+      },
+      "without_rules": {
+        "aurc": 0.05062512682724837,
+        "ci": [
+          0.0253795153398887,
+          0.08245455724434202
+        ],
+        "minus_min_field_prob_ci": [
+          -0.044169955617914314,
+          0.027453695825770567
+        ]
+      },
+      "without_structure": {
+        "aurc": 0.08455440987900736,
+        "ci": [
+          0.045456771869660254,
+          0.12983604699051002
+        ],
+        "minus_min_field_prob_ci": [
+          -0.01638042452296216,
+          0.07143031681982334
+        ]
+      }
+    },
+    "fusion_weights": {
+      "min_field_prob": 0.1349448784452647,
+      "total_prob": 0.3856770465153799,
+      "competing_total": -0.09439858121280631,
+      "possible_missed_field": 0.044948425315084896,
+      "min_field_ocr_conf": -0.6080578988195307,
+      "mean_ocr_conf": 0.6316906611654006,
+      "sum_check": 1.1481619239956489,
+      "cash_check": 0.23836331392339677,
+      "items_check": 0.7662881048343294,
+      "rules_agree": 0.7590333981370554,
+      "conflicting_values": -0.7210019509736171,
+      "fields_found": 0.12561783838937426
+    },
+    "resplits": [
+      {
+        "alpha": 0.02,
+        "rule": "fixed_0.95",
+        "coverage": 0.6311020408163265,
+        "coverage_sd": 0.03999804243439825,
+        "risk": 0.0259290788614294,
+        "splits_over_alpha": 0.512,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.21567346938775508,
+        "coverage_sd": 0.24212922637658307,
+        "risk": 0.02593157734913987,
+        "splits_over_alpha": 0.352,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.03083673469387755,
+        "coverage_sd": 0.13272114265489815,
+        "risk": 0.004879838381800079,
+        "splits_over_alpha": 0.058,
+        "splits_accepting_nothing": 0.942
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0013673469387755102,
+        "coverage_sd": 0.030544216929533498,
+        "risk": 0.00017910447761194028,
+        "splits_over_alpha": 0.002,
+        "splits_accepting_nothing": 0.998
+      },
+      {
+        "alpha": 0.05,
+        "rule": "fixed_0.95",
+        "coverage": 0.6311020408163265,
+        "coverage_sd": 0.03999804243439825,
+        "risk": 0.0259290788614294,
+        "splits_over_alpha": 0.068,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.7483877551020408,
+        "coverage_sd": 0.052027845522415114,
+        "risk": 0.05069746072471105,
+        "splits_over_alpha": 0.464,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.7251836734693877,
+        "coverage_sd": 0.05333853750813639,
+        "risk": 0.04503503516275717,
+        "splits_over_alpha": 0.414,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.01753061224489796,
+        "coverage_sd": 0.09504732375297625,
+        "risk": 0.0039057865044400445,
+        "splits_over_alpha": 0.04,
+        "splits_accepting_nothing": 0.96
+      },
+      {
+        "alpha": 0.1,
+        "rule": "fixed_0.95",
+        "coverage": 0.6311020408163265,
+        "coverage_sd": 0.03999804243439825,
+        "risk": 0.0259290788614294,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8891020408163265,
+        "coverage_sd": 0.03519827813743262,
+        "risk": 0.10029653389107851,
+        "splits_over_alpha": 0.456,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8778571428571429,
+        "coverage_sd": 0.03916174450153064,
+        "risk": 0.09603664435990608,
+        "splits_over_alpha": 0.408,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.03330612244897959,
+        "coverage_sd": 0.16305800104090842,
+        "risk": 0.004793675683664226,
+        "splits_over_alpha": 0.02,
+        "splits_accepting_nothing": 0.958
+      },
+      {
+        "alpha": 0.15,
+        "rule": "fixed_0.95",
+        "coverage": 0.6311020408163265,
+        "coverage_sd": 0.03999804243439825,
+        "risk": 0.0259290788614294,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.959795918367347,
+        "coverage_sd": 0.024035757064409434,
+        "risk": 0.14598426800470463,
+        "splits_over_alpha": 0.424,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.953469387755102,
+        "coverage_sd": 0.024238506681808956,
+        "risk": 0.14160932521230596,
+        "splits_over_alpha": 0.394,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.0913061224489796,
+        "coverage_sd": 0.17449435964911425,
+        "risk": 0.03285167362554178,
+        "splits_over_alpha": 0.082,
+        "splits_accepting_nothing": 0.224
+      }
+    ],
+    "resplits_min_field_prob": [
+      {
+        "alpha": 0.02,
+        "rule": "fixed_0.95",
+        "coverage": 0.7838163265306123,
+        "coverage_sd": 0.034524502523120754,
+        "risk": 0.07175014417113502,
+        "splits_over_alpha": 0.988,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.2246530612244898,
+        "coverage_sd": 0.19633982728955332,
+        "risk": 0.027429430422256467,
+        "splits_over_alpha": 0.508,
+        "splits_accepting_nothing": 0.066
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.05118367346938776,
+        "coverage_sd": 0.12689699423950937,
+        "risk": 0.011070266523396186,
+        "splits_over_alpha": 0.166,
+        "splits_accepting_nothing": 0.834
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_sd": 0.0,
+        "risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "fixed_0.95",
+        "coverage": 0.7838163265306123,
+        "coverage_sd": 0.034524502523120754,
+        "risk": 0.07175014417113502,
+        "splits_over_alpha": 0.826,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.6055102040816327,
+        "coverage_sd": 0.09751835333832076,
+        "risk": 0.05247041090658468,
+        "splits_over_alpha": 0.484,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.5397142857142858,
+        "coverage_sd": 0.11660918756215868,
+        "risk": 0.0452912709194338,
+        "splits_over_alpha": 0.436,
+        "splits_accepting_nothing": 0.006
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.07622448979591838,
+        "coverage_sd": 0.12793538007285424,
+        "risk": 0.016705736016137878,
+        "splits_over_alpha": 0.116,
+        "splits_accepting_nothing": 0.704
+      },
+      {
+        "alpha": 0.1,
+        "rule": "fixed_0.95",
+        "coverage": 0.7838163265306123,
+        "coverage_sd": 0.034524502523120754,
+        "risk": 0.07175014417113502,
+        "splits_over_alpha": 0.138,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8843673469387754,
+        "coverage_sd": 0.038062422698215664,
+        "risk": 0.10039032407494589,
+        "splits_over_alpha": 0.468,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8726938775510205,
+        "coverage_sd": 0.04223235542880076,
+        "risk": 0.09559190312901107,
+        "splits_over_alpha": 0.418,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.208,
+        "coverage_sd": 0.31527153631062776,
+        "risk": 0.02511731482037065,
+        "splits_over_alpha": 0.068,
+        "splits_accepting_nothing": 0.634
+      },
+      {
+        "alpha": 0.15,
+        "rule": "fixed_0.95",
+        "coverage": 0.7838163265306123,
+        "coverage_sd": 0.034524502523120754,
+        "risk": 0.07175014417113502,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9574489795918367,
+        "coverage_sd": 0.025832857496748452,
+        "risk": 0.14569301232955167,
+        "splits_over_alpha": 0.448,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9518775510204082,
+        "coverage_sd": 0.025390215774182736,
+        "risk": 0.1417175310070411,
+        "splits_over_alpha": 0.416,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.335,
+        "coverage_sd": 0.4413145686712024,
+        "risk": 0.044518309689329225,
+        "splits_over_alpha": 0.078,
+        "splits_accepting_nothing": 0.634
+      }
+    ]
+  }
+}

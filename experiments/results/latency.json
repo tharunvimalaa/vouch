@@ -1,0 +1,68 @@
+{
+  "machine": "Darwin arm64",
+  "rows": [
+    {
+      "backend": "torch-cpu",
+      "p50_ms": 40.58383358642459,
+      "p95_ms": 60.63232495216652,
+      "peak_rss_mb": 852.46875,
+      "file_mb": 450.5982,
+      "record_accuracy": 0.8187919463087249,
+      "documents": 298
+    },
+    {
+      "backend": "torch-mps",
+      "p50_ms": 27.11560344323516,
+      "p95_ms": 63.285050028935075,
+      "peak_rss_mb": 586.390625,
+      "file_mb": 450.5982,
+      "record_accuracy": 0.8187919463087249,
+      "documents": 298
+    },
+    {
+      "backend": "onnx",
+      "p50_ms": 59.06381248496473,
+      "p95_ms": 143.85746440384523,
+      "peak_rss_mb": 1145.78125,
+      "file_mb": 448.464398,
+      "record_accuracy": 0.8187919463087249,
+      "documents": 298
+    },
+    {
+      "backend": "onnx-int8",
+      "p50_ms": 20.71331290062517,
+      "p95_ms": 49.66140794567762,
+      "peak_rss_mb": 697.8125,
+      "file_mb": 112.877418,
+      "record_accuracy": 0.8087248322147651,
+      "documents": 298
+    }
+  ],
+  "requests": {
+    "documents": 40,
+    "ocr_p50_ms": 613.1763334851712,
+    "extract_p50_ms": 62.47820844873786,
+    "total_p50_ms": 682.5660419417545,
+    "total_p95_ms": 1554.5959305483843
+  },
+  "throughput": [
+    {
+      "workers": 1,
+      "threads_per_worker": 8,
+      "receipts_per_second": 1.2606485181803584,
+      "peak_rss_mb_per_worker": 2081.15625
+    },
+    {
+      "workers": 2,
+      "threads_per_worker": 4,
+      "receipts_per_second": 1.5587603514404589,
+      "peak_rss_mb_per_worker": 1892.34375
+    },
+    {
+      "workers": 4,
+      "threads_per_worker": 2,
+      "receipts_per_second": 1.9673093412186975,
+      "peak_rss_mb_per_worker": 1648.890625
+    }
+  ]
+}

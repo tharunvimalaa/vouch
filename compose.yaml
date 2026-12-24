@@ -1,0 +1,12 @@
+services:
+  vouch:
+    build: .
+    ports: ["127.0.0.1:${VOUCH_PORT:-8000}:8000"]
+    volumes:
+      # The released model is downloaded here on first start. To serve one you trained:
+      # VOUCH_MODEL=./artifacts/model docker compose up --build
+      - ${VOUCH_MODEL:-model}:/app/artifacts/model
+      - store:/app/artifacts/store
+volumes:
+  model:
+  store:

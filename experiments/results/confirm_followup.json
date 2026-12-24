@@ -1,0 +1,874 @@
+{
+  "delta": 0.1,
+  "sizes": {
+    "fit": 350,
+    "dev": 48,
+    "score_fit": 100,
+    "calib": 300,
+    "test": 200
+  },
+  "boosted_trees": {
+    "policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 200,
+        "wrong": 74,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9817246596448638,
+          1.0
+        ],
+        "risk": 0.37,
+        "risk_ci": [
+          0.30296982427123703,
+          0.4409464847847406
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 78,
+        "wrong": 9,
+        "coverage": 0.39,
+        "coverage_ci": [
+          0.32199106211524076,
+          0.46132123254499857
+        ],
+        "risk": 0.11538461538461539,
+        "risk_ci": [
+          0.05414028572545804,
+          0.2077679224062687
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 53,
+        "wrong": 6,
+        "coverage": 0.265,
+        "coverage_ci": [
+          0.2052390913859232,
+          0.33187009220861813
+        ],
+        "risk": 0.11320754716981132,
+        "risk_ci": [
+          0.042696394936273696,
+          0.23028991637086313
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 6,
+        "wrong": 0,
+        "coverage": 0.03,
+        "coverage_ci": [
+          0.011087455672254776,
+          0.064150626705027
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          0.45925812643990044
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 111,
+        "wrong": 9,
+        "coverage": 0.555,
+        "coverage_ci": [
+          0.4832463111925737,
+          0.62509890528149
+        ],
+        "risk": 0.08108108108108109,
+        "risk_ci": [
+          0.03774640400345537,
+          0.1483416859623683
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "observed error under limit",
+        "threshold": 0.7882698338883541,
+        "posted": 106,
+        "wrong": 8,
+        "coverage": 0.53,
+        "coverage_ci": [
+          0.45833050041147505,
+          0.6007670588028855
+        ],
+        "risk": 0.07547169811320754,
+        "risk_ci": [
+          0.03314581053840785,
+          0.14330113295410474
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "certified confidence",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "Vouch",
+        "threshold": 0.9317422628843193,
+        "posted": 42,
+        "wrong": 0,
+        "coverage": 0.21,
+        "coverage_ci": [
+          0.15573975672412835,
+          0.27306870461379884
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          0.08408385494035513
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "observed error under limit",
+        "threshold": 0.6079931556586865,
+        "posted": 128,
+        "wrong": 13,
+        "coverage": 0.64,
+        "coverage_ci": [
+          0.5692860539812827,
+          0.7064952791088333
+        ],
+        "risk": 0.1015625,
+        "risk_ci": [
+          0.055195495581466934,
+          0.16741231636864182
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "certified confidence",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "Vouch",
+        "threshold": 0.6718578181870635,
+        "posted": 116,
+        "wrong": 11,
+        "coverage": 0.58,
+        "coverage_ci": [
+          0.5083361748773801,
+          0.649256142208944
+        ],
+        "risk": 0.09482758620689655,
+        "risk_ci": [
+          0.0482940887965664,
+          0.16333953564569687
+        ]
+      }
+    ],
+    "resplits": {
+      "Vouch": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.18911666666666666,
+          "nothing": 0.5233333333333333,
+          "pooled_risk": 0.03489909227108487
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.5514333333333333,
+          "nothing": 0.0,
+          "pooled_risk": 0.06730943601523302
+        }
+      ],
+      "confidence": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.0,
+          "nothing": 1.0,
+          "pooled_risk": 0.0
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.015466666666666668,
+          "nothing": 0.9633333333333334,
+          "pooled_risk": 0.15517241379310345
+        }
+      ]
+    }
+  },
+  "seed_0": {
+    "policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 200,
+        "wrong": 60,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9817246596448638,
+          1.0
+        ],
+        "risk": 0.3,
+        "risk_ci": [
+          0.23738964407544727,
+          0.3686498754590013
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 124,
+        "wrong": 12,
+        "coverage": 0.62,
+        "coverage_ci": [
+          0.5488512420834482,
+          0.6875345648223293
+        ],
+        "risk": 0.0967741935483871,
+        "risk_ci": [
+          0.05101127415602691,
+          0.16294377203371394
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 114,
+        "wrong": 8,
+        "coverage": 0.57,
+        "coverage_ci": [
+          0.49827915282842195,
+          0.6396144081730113
+        ],
+        "risk": 0.07017543859649122,
+        "risk_ci": [
+          0.030781985778528913,
+          0.13359563208576852
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 30,
+        "wrong": 2,
+        "coverage": 0.15,
+        "coverage_ci": [
+          0.10354952352186264,
+          0.2071587036685507
+        ],
+        "risk": 0.06666666666666667,
+        "risk_ci": [
+          0.00817813446065631,
+          0.22073540152296187
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 122,
+        "wrong": 10,
+        "coverage": 0.61,
+        "coverage_ci": [
+          0.5386787674550014,
+          0.6780089378847592
+        ],
+        "risk": 0.08196721311475409,
+        "risk_ci": [
+          0.0400070542571787,
+          0.14557636461612683
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "observed error under limit",
+        "threshold": 0.6862988461789521,
+        "posted": 126,
+        "wrong": 6,
+        "coverage": 0.63,
+        "coverage_ci": [
+          0.5590535152152594,
+          0.6970301757287629
+        ],
+        "risk": 0.047619047619047616,
+        "risk_ci": [
+          0.017673307076270618,
+          0.1007656089138282
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "certified confidence",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "Vouch",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "observed error under limit",
+        "threshold": 0.43253993337179225,
+        "posted": 145,
+        "wrong": 15,
+        "coverage": 0.725,
+        "coverage_ci": [
+          0.6575745813762495,
+          0.7856225847569046
+        ],
+        "risk": 0.10344827586206896,
+        "risk_ci": [
+          0.05906541337055343,
+          0.164878213141692
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "certified confidence",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "Vouch",
+        "threshold": 0.5741683465427929,
+        "posted": 134,
+        "wrong": 8,
+        "coverage": 0.67,
+        "coverage_ci": [
+          0.6001707396669453,
+          0.7347017965274382
+        ],
+        "risk": 0.05970149253731343,
+        "risk_ci": [
+          0.026124487660748603,
+          0.11424684023814807
+        ]
+      }
+    ],
+    "resplits": {
+      "Vouch": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.17408333333333334,
+          "nothing": 0.5933333333333334,
+          "pooled_risk": 0.0385830540928674
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.7081000000000001,
+          "nothing": 0.0,
+          "pooled_risk": 0.06540978204585039
+        }
+      ],
+      "confidence": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.016666666666666666,
+          "nothing": 0.9466666666666667,
+          "pooled_risk": 0.105
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.10008333333333333,
+          "nothing": 0.8333333333333334,
+          "pooled_risk": 0.10291423813488759
+        }
+      ]
+    }
+  },
+  "seed_1": {
+    "policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 200,
+        "wrong": 67,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9817246596448638,
+          1.0
+        ],
+        "risk": 0.335,
+        "risk_ci": [
+          0.26997915515736964,
+          0.4049966413494097
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 109,
+        "wrong": 10,
+        "coverage": 0.545,
+        "coverage_ci": [
+          0.4732592475189884,
+          0.6153869579610831
+        ],
+        "risk": 0.09174311926605505,
+        "risk_ci": [
+          0.044875713458036634,
+          0.1622518533506907
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 93,
+        "wrong": 8,
+        "coverage": 0.465,
+        "coverage_ci": [
+          0.39435273526145703,
+          0.5367001422116788
+        ],
+        "risk": 0.08602150537634409,
+        "risk_ci": [
+          0.03787203609336514,
+          0.1624772433780166
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 24,
+        "wrong": 2,
+        "coverage": 0.12,
+        "coverage_ci": [
+          0.07842024799636271,
+          0.1732723511641222
+        ],
+        "risk": 0.08333333333333333,
+        "risk_ci": [
+          0.010256341281250152,
+          0.26997280155760356
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 117,
+        "wrong": 11,
+        "coverage": 0.585,
+        "coverage_ci": [
+          0.5133753143831974,
+          0.6540663318192197
+        ],
+        "risk": 0.09401709401709402,
+        "risk_ci": [
+          0.0478728905436668,
+          0.16199702780001252
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "observed error under limit",
+        "threshold": 0.8171986932823726,
+        "posted": 90,
+        "wrong": 3,
+        "coverage": 0.45,
+        "coverage_ci": [
+          0.37975358997888464,
+          0.5217506890064616
+        ],
+        "risk": 0.03333333333333333,
+        "risk_ci": [
+          0.006927602731010165,
+          0.0943360934131362
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "certified confidence",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "Vouch",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "observed error under limit",
+        "threshold": 0.40545693101468777,
+        "posted": 152,
+        "wrong": 21,
+        "coverage": 0.76,
+        "coverage_ci": [
+          0.6946937143528606,
+          0.8174280961075273
+        ],
+        "risk": 0.13815789473684212,
+        "risk_ci": [
+          0.08760052485971537,
+          0.203404934890544
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "certified confidence",
+        "threshold": 0.9364089708144847,
+        "posted": 102,
+        "wrong": 10,
+        "coverage": 0.51,
+        "coverage_ci": [
+          0.4385217225621664,
+          0.5811774847945148
+        ],
+        "risk": 0.09803921568627451,
+        "risk_ci": [
+          0.048022764558427126,
+          0.17291434347330456
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "Vouch",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "resplits": {
+      "Vouch": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.0045,
+          "nothing": 0.99,
+          "pooled_risk": 0.05555555555555555
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.43784999999999996,
+          "nothing": 0.36333333333333334,
+          "pooled_risk": 0.07464504586806744
+        }
+      ],
+      "confidence": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.02121666666666667,
+          "nothing": 0.9433333333333334,
+          "pooled_risk": 0.09269442262372349
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.39540000000000003,
+          "nothing": 0.07,
+          "pooled_risk": 0.07165739335693812
+        }
+      ]
+    }
+  },
+  "seed_2": {
+    "policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 200,
+        "wrong": 60,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9817246596448638,
+          1.0
+        ],
+        "risk": 0.3,
+        "risk_ci": [
+          0.23738964407544727,
+          0.3686498754590013
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 131,
+        "wrong": 17,
+        "coverage": 0.655,
+        "coverage_ci": [
+          0.5846927609896106,
+          0.720634524028434
+        ],
+        "risk": 0.1297709923664122,
+        "risk_ci": [
+          0.07744884586518536,
+          0.19962872542160676
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 119,
+        "wrong": 12,
+        "coverage": 0.595,
+        "coverage_ci": [
+          0.5234750247167229,
+          0.6636651699453826
+        ],
+        "risk": 0.10084033613445378,
+        "risk_ci": [
+          0.053200554426632345,
+          0.16952319539052593
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 56,
+        "wrong": 3,
+        "coverage": 0.28,
+        "coverage_ci": [
+          0.21896115567003302,
+          0.3476887372046082
+        ],
+        "risk": 0.05357142857142857,
+        "risk_ci": [
+          0.011186970834174505,
+          0.14867445094719112
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 121,
+        "wrong": 10,
+        "coverage": 0.605,
+        "coverage_ci": [
+          0.5336035719734817,
+          0.6732350081949366
+        ],
+        "risk": 0.08264462809917356,
+        "risk_ci": [
+          0.040343733319319626,
+          0.14673658773770834
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "observed error under limit",
+        "threshold": 0.8559504835115241,
+        "posted": 87,
+        "wrong": 1,
+        "coverage": 0.435,
+        "coverage_ci": [
+          0.3652170691696519,
+          0.5067387921875272
+        ],
+        "risk": 0.011494252873563218,
+        "risk_ci": [
+          0.0002909669480802576,
+          0.062384320254167264
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "certified confidence",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.05,
+        "policy": "Vouch",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "observed error under limit",
+        "threshold": 0.4294541651273861,
+        "posted": 153,
+        "wrong": 17,
+        "coverage": 0.765,
+        "coverage_ci": [
+          0.700038127352751,
+          0.8219292653993124
+        ],
+        "risk": 0.1111111111111111,
+        "risk_ci": [
+          0.06607388811662787,
+          0.17193237549182067
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "certified confidence",
+        "threshold": null,
+        "posted": 0,
+        "wrong": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.01827534035513624
+        ],
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "alpha": 0.1,
+        "policy": "Vouch",
+        "threshold": 0.5699909427247745,
+        "posted": 138,
+        "wrong": 9,
+        "coverage": 0.69,
+        "coverage_ci": [
+          0.6209229594796742,
+          0.7533419625582742
+        ],
+        "risk": 0.06521739130434782,
+        "risk_ci": [
+          0.030252733312043006,
+          0.1201921556072218
+        ]
+      }
+    ],
+    "resplits": {
+      "Vouch": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.15558333333333332,
+          "nothing": 0.5966666666666667,
+          "pooled_risk": 0.03385109801821103
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.71565,
+          "nothing": 0.0,
+          "pooled_risk": 0.06900486736998998
+        }
+      ],
+      "confidence": [
+        {
+          "alpha": 0.05,
+          "coverage": 0.00755,
+          "nothing": 0.98,
+          "pooled_risk": 0.09933774834437085
+        },
+        {
+          "alpha": 0.1,
+          "coverage": 0.05766666666666667,
+          "nothing": 0.9,
+          "pooled_risk": 0.1023121387283237
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+ "receipt-1": {
+  "total.total_price": [],
+  "sub_total.subtotal_price": [],
+  "sub_total.tax_price": [],
+  "sub_total.service_price": [],
+  "sub_total.discount_price": []
+ },
+ "receipt-2": {
+  "total.total_price": [
+   242528.0
+  ],
+  "sub_total.subtotal_price": [
+   208000.0
+  ],
+  "sub_total.tax_price": [
+   22048.0
+  ],
+  "sub_total.service_price": [
+   12480.0
+  ],
+  "sub_total.discount_price": []
+ },
+ "receipt-3": {
+  "total.total_price": [
+   57000.0
+  ],
+  "sub_total.subtotal_price": [
+   57000.0
+  ],
+  "sub_total.tax_price": [],
+  "sub_total.service_price": [],
+  "sub_total.discount_price": []
+ },
+ "receipt-4": {
+  "total.total_price": [
+   73450.0
+  ],
+  "sub_total.subtotal_price": [
+   65000.0
+  ],
+  "sub_total.tax_price": [
+   6500.0
+  ],
+  "sub_total.service_price": [
+   1950.0
+  ],
+  "sub_total.discount_price": []
+ },
+ "receipt-5": {
+  "total.total_price": [
+   83716.0
+  ],
+  "sub_total.subtotal_price": [
+   83716.0
+  ],
+  "sub_total.tax_price": [],
+  "sub_total.service_price": [],
+  "sub_total.discount_price": []
+ },
+ "receipt-6": {
+  "total.total_price": [
+   36000.0
+  ],
+  "sub_total.subtotal_price": [
+   36000.0
+  ],
+  "sub_total.tax_price": [],
+  "sub_total.service_price": [],
+  "sub_total.discount_price": []
+ },
+ "receipt-7-blur": {
+  "total.total_price": [
+   92000.0
+  ],
+  "sub_total.subtotal_price": [],
+  "sub_total.tax_price": [],
+  "sub_total.service_price": [],
+  "sub_total.discount_price": []
+ },
+ "receipt-8-low_resolution": {
+  "total.total_price": [
+   113886.0
+  ],
+  "sub_total.subtotal_price": [
+   85500.0
+  ],
+  "sub_total.tax_price": [
+   18126.0
+  ],
+  "sub_total.service_price": [
+   10260.0
+  ],
+  "sub_total.discount_price": []
+ }
+}

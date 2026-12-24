@@ -1,0 +1,16 @@
+{
+  "duplicates_dropped": [
+    [
+      "train-00000-0109",
+      "train-00000-0058"
+    ],
+    [
+      "train-00001-0085",
+      "train-00001-0065"
+    ]
+  ],
+  "empty_dropped": [],
+  "no_total": 28,
+  "documents": 998,
+  "ocr_no_words": 0
+}

@@ -1,0 +1,1886 @@
+{
+  "simulated": [
+    {
+      "world": "easy",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.5017452600000001,
+      "nothing": 0.14,
+      "violations": 0.045
+    },
+    {
+      "world": "easy",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.37039309000000004,
+      "nothing": 0.406,
+      "violations": 0.045
+    },
+    {
+      "world": "easy",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.34900171999999996,
+      "nothing": 0.406,
+      "violations": 0.032
+    },
+    {
+      "world": "easy",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.33571202,
+      "nothing": 0.394,
+      "violations": 0.01
+    },
+    {
+      "world": "easy",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.20428012,
+      "nothing": 0.611,
+      "violations": 0.001
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.16021931,
+      "nothing": 0.7,
+      "violations": 0.038
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.11678633,
+      "nothing": 0.799,
+      "violations": 0.048
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.11037084,
+      "nothing": 0.799,
+      "violations": 0.026
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.06942859,
+      "nothing": 0.866,
+      "violations": 0.009
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.029078279999999998,
+      "nothing": 0.943,
+      "violations": 0.001
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.012878029999999999,
+      "nothing": 0.975,
+      "violations": 0.025
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.00859127,
+      "nothing": 0.985,
+      "violations": 0.015
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.00789356,
+      "nothing": 0.985,
+      "violations": 0.015
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.0036765800000000005,
+      "nothing": 0.992,
+      "violations": 0.008
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.00089776,
+      "nothing": 0.998,
+      "violations": 0.002
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.10873896999999999,
+      "nothing": 0.735,
+      "violations": 0.029
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.08542061999999999,
+      "nothing": 0.804,
+      "violations": 0.031
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.08798811000000001,
+      "nothing": 0.804,
+      "violations": 0.026
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.06257895999999999,
+      "nothing": 0.849,
+      "violations": 0.01
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.0092859,
+      "nothing": 0.983,
+      "violations": 0.004
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.027796779999999997,
+      "nothing": 0.953,
+      "violations": 0.047
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.03698657,
+      "nothing": 0.957,
+      "violations": 0.043
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.03460839,
+      "nothing": 0.957,
+      "violations": 0.043
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.016099679999999998,
+      "nothing": 0.976,
+      "violations": 0.024
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.006856920000000001,
+      "nothing": 0.991,
+      "violations": 0.009
+    },
+    {
+      "world": "easy",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.75824887,
+      "nothing": 0.009,
+      "violations": 0.049
+    },
+    {
+      "world": "easy",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.7423942600000001,
+      "nothing": 0.035,
+      "violations": 0.049
+    },
+    {
+      "world": "easy",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.72493627,
+      "nothing": 0.035,
+      "violations": 0.044
+    },
+    {
+      "world": "easy",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.72433293,
+      "nothing": 0.0,
+      "violations": 0.01
+    },
+    {
+      "world": "easy",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.6451695,
+      "nothing": 0.003,
+      "violations": 0.002
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.47372740999999996,
+      "nothing": 0.287,
+      "violations": 0.045
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.58810613,
+      "nothing": 0.158,
+      "violations": 0.054
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.5516628100000001,
+      "nothing": 0.158,
+      "violations": 0.035
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.54158814,
+      "nothing": 0.157,
+      "violations": 0.016
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.40423982999999997,
+      "nothing": 0.285,
+      "violations": 0.002
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.08602934,
+      "nothing": 0.866,
+      "violations": 0.02
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.24951205,
+      "nothing": 0.629,
+      "violations": 0.051
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.22933914,
+      "nothing": 0.629,
+      "violations": 0.027
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.16718855999999999,
+      "nothing": 0.73,
+      "violations": 0.013
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.08917896,
+      "nothing": 0.841,
+      "violations": 0.005
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.39391999000000005,
+      "nothing": 0.125,
+      "violations": 0.006
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.49888704,
+      "nothing": 0.135,
+      "violations": 0.005
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.70666942,
+      "nothing": 0.135,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.32225489,
+      "nothing": 0.293,
+      "violations": 0.002
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.51289903,
+      "nothing": 0.154,
+      "violations": 0.0
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.0157528,
+      "nothing": 0.957,
+      "violations": 0.043
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.034866219999999996,
+      "nothing": 0.955,
+      "violations": 0.045
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.03363541,
+      "nothing": 0.955,
+      "violations": 0.045
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.011453070000000001,
+      "nothing": 0.981,
+      "violations": 0.019
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.009244500000000003,
+      "nothing": 0.986,
+      "violations": 0.014
+    },
+    {
+      "world": "easy",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.85113499,
+      "nothing": 0.029,
+      "violations": 0.05
+    },
+    {
+      "world": "easy",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.87494336,
+      "nothing": 0.002,
+      "violations": 0.051
+    },
+    {
+      "world": "easy",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.8687245299999999,
+      "nothing": 0.002,
+      "violations": 0.05
+    },
+    {
+      "world": "easy",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.8461274,
+      "nothing": 0.0,
+      "violations": 0.015
+    },
+    {
+      "world": "easy",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.7832151300000001,
+      "nothing": 0.0,
+      "violations": 0.001
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.66836823,
+      "nothing": 0.183,
+      "violations": 0.033
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.8218632,
+      "nothing": 0.007,
+      "violations": 0.038
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.80288435,
+      "nothing": 0.007,
+      "violations": 0.031
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.78383494,
+      "nothing": 0.003,
+      "violations": 0.013
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.70577026,
+      "nothing": 0.012,
+      "violations": 0.0
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.1646647,
+      "nothing": 0.805,
+      "violations": 0.022
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.7429758300000001,
+      "nothing": 0.117,
+      "violations": 0.056
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.68501296,
+      "nothing": 0.117,
+      "violations": 0.03
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.67972215,
+      "nothing": 0.116,
+      "violations": 0.016
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.52733471,
+      "nothing": 0.238,
+      "violations": 0.006
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.62016008,
+      "nothing": 0.097,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.82645575,
+      "nothing": 0.001,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.9824590400000001,
+      "nothing": 0.001,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.63258654,
+      "nothing": 0.06,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.96482466,
+      "nothing": 0.003,
+      "violations": 0.0
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.01131821,
+      "nothing": 0.961,
+      "violations": 0.039
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.025707430000000003,
+      "nothing": 0.964,
+      "violations": 0.036
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.02361669,
+      "nothing": 0.964,
+      "violations": 0.036
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.010893660000000001,
+      "nothing": 0.977,
+      "violations": 0.023
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.0084852,
+      "nothing": 0.985,
+      "violations": 0.015
+    },
+    {
+      "world": "easy",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.9120594100000001,
+      "nothing": 0.045,
+      "violations": 0.0
+    },
+    {
+      "world": "easy",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.95454754,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "easy",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9522414699999999,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "easy",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.93133165,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "easy",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8663537200000001,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.7833404700000001,
+      "nothing": 0.146,
+      "violations": 0.002
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.92028769,
+      "nothing": 0.001,
+      "violations": 0.002
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9116377800000001,
+      "nothing": 0.001,
+      "violations": 0.002
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.8927541800000001,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "noisy top",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8274789499999999,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.21821669,
+      "nothing": 0.764,
+      "violations": 0.0
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.9546126099999999,
+      "nothing": 0.007,
+      "violations": 0.0
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9201247499999999,
+      "nothing": 0.007,
+      "violations": 0.0
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.9207612799999999,
+      "nothing": 0.011,
+      "violations": 0.0
+    },
+    {
+      "world": "worst at the top",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8467487000000001,
+      "nothing": 0.015,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.84217895,
+      "nothing": 0.095,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.97368577,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9898259800000001,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.90790651,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "bump below the top",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.9898259800000001,
+      "nothing": 0.0,
+      "violations": 0.0
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.00684473,
+      "nothing": 0.96,
+      "violations": 0.04
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.018354190000000003,
+      "nothing": 0.967,
+      "violations": 0.033
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.01741837,
+      "nothing": 0.967,
+      "violations": 0.033
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.01152913,
+      "nothing": 0.976,
+      "violations": 0.024
+    },
+    {
+      "world": "just over the limit",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.008025790000000001,
+      "nothing": 0.983,
+      "violations": 0.017
+    }
+  ],
+  "old_pool": [
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.3821428571428571,
+      "nothing": 0.46,
+      "pooled_risk": 0.03515798842901647
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.507517006802721,
+      "nothing": 0.2733333333333333,
+      "pooled_risk": 0.03257154346223443
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.48561224489795923,
+      "nothing": 0.2733333333333333,
+      "pooled_risk": 0.030328500385234995
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.17551020408163262,
+      "nothing": 0.7466666666666667,
+      "pooled_risk": 0.043798449612403104
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.07931972789115646,
+      "nothing": 0.87,
+      "pooled_risk": 0.05102915951972556
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.8398979591836735,
+      "nothing": 0.0033333333333333335,
+      "pooled_risk": 0.06807597294779898
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.8427551020408164,
+      "nothing": 0.0,
+      "pooled_risk": 0.06812769907575573
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.8425170068027211,
+      "nothing": 0.0,
+      "pooled_risk": 0.06794509487283004
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.8255782312925171,
+      "nothing": 0.0,
+      "pooled_risk": 0.05664963744232037
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.7954421768707484,
+      "nothing": 0.0,
+      "pooled_risk": 0.03343880954417173
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.0,
+      "nothing": 1.0,
+      "pooled_risk": 0.0
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.8957482993197281,
+      "nothing": 0.0,
+      "pooled_risk": 0.10544902221378394
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.8195578231292519,
+      "nothing": 0.0,
+      "pooled_risk": 0.05465864287196514
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.8794217687074831,
+      "nothing": 0.0,
+      "pooled_risk": 0.09321214465287178
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.8482653061224489,
+      "nothing": 0.0,
+      "pooled_risk": 0.07426119732146437
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.0,
+      "nothing": 1.0,
+      "pooled_risk": 0.0
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.9556462585034015,
+      "nothing": 0.0,
+      "pooled_risk": 0.14962984054669703
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.8539795918367346,
+      "nothing": 0.0,
+      "pooled_risk": 0.07292786872187039
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.9343537414965986,
+      "nothing": 0.0,
+      "pooled_risk": 0.1314160902803058
+    },
+    {
+      "seed": 0,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8666326530612245,
+      "nothing": 0.0,
+      "pooled_risk": 0.08253856116802072
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.08938775510204082,
+      "nothing": 0.8666666666666667,
+      "pooled_risk": 0.06126331811263318
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.08938775510204082,
+      "nothing": 0.8666666666666667,
+      "pooled_risk": 0.06126331811263318
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.07897959183673468,
+      "nothing": 0.8666666666666667,
+      "pooled_risk": 0.056847545219638244
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.030510204081632655,
+      "nothing": 0.9566666666666667,
+      "pooled_risk": 0.07357859531772576
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.011632653061224489,
+      "nothing": 0.9833333333333333,
+      "pooled_risk": 0.07602339181286549
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.5522108843537415,
+      "nothing": 0.3233333333333333,
+      "pooled_risk": 0.07003387742531568
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.8119727891156462,
+      "nothing": 0.0,
+      "pooled_risk": 0.06191353887399464
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.7788435374149659,
+      "nothing": 0.0,
+      "pooled_risk": 0.06328063586339418
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.7845578231292517,
+      "nothing": 0.0,
+      "pooled_risk": 0.05380213300962455
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.6612925170068028,
+      "nothing": 0.09666666666666666,
+      "pooled_risk": 0.04624009875527209
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.8898979591836735,
+      "nothing": 0.0,
+      "pooled_risk": 0.10939112487100103
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.8898979591836735,
+      "nothing": 0.0,
+      "pooled_risk": 0.10939112487100103
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.8898979591836735,
+      "nothing": 0.0,
+      "pooled_risk": 0.10939112487100103
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.8685034013605442,
+      "nothing": 0.0,
+      "pooled_risk": 0.09395316049189316
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.7792857142857142,
+      "nothing": 0.0,
+      "pooled_risk": 0.0463969272401903
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.9316666666666666,
+      "nothing": 0.02666666666666667,
+      "pooled_risk": 0.15610967105983717
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.9569047619047618,
+      "nothing": 0.0,
+      "pooled_risk": 0.15536913944478015
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9567346938775511,
+      "nothing": 0.0,
+      "pooled_risk": 0.1552901023890785
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.9330272108843538,
+      "nothing": 0.0,
+      "pooled_risk": 0.14155517480223107
+    },
+    {
+      "seed": 0,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8831972789115646,
+      "nothing": 0.0,
+      "pooled_risk": 0.1084109989986906
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.1645578231292517,
+      "nothing": 0.67,
+      "pooled_risk": 0.04898718478710211
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.13448979591836732,
+      "nothing": 0.8166666666666667,
+      "pooled_risk": 0.060950935761254425
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.12462585034013604,
+      "nothing": 0.8166666666666667,
+      "pooled_risk": 0.05867903930131004
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.10921768707482991,
+      "nothing": 0.8133333333333334,
+      "pooled_risk": 0.05886016817190906
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.01,
+      "nothing": 0.9866666666666667,
+      "pooled_risk": 0.0782312925170068
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.8217687074829932,
+      "nothing": 0.0,
+      "pooled_risk": 0.062417218543046354
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.8217687074829932,
+      "nothing": 0.0,
+      "pooled_risk": 0.062417218543046354
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.8151700680272108,
+      "nothing": 0.0,
+      "pooled_risk": 0.05766502545272469
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.7998299319727892,
+      "nothing": 0.0033333333333333335,
+      "pooled_risk": 0.05366787157133744
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.7542517006802721,
+      "nothing": 0.0033333333333333335,
+      "pooled_risk": 0.03869222096956031
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.8687074829931972,
+      "nothing": 0.01,
+      "pooled_risk": 0.1057556773688332
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.8775850340136052,
+      "nothing": 0.0,
+      "pooled_risk": 0.10553854501763497
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.8767687074829932,
+      "nothing": 0.0,
+      "pooled_risk": 0.10540404236334718
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.8622108843537416,
+      "nothing": 0.0,
+      "pooled_risk": 0.09306087025129196
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.819625850340136,
+      "nothing": 0.0,
+      "pooled_risk": 0.06685479520272233
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.9235034013605442,
+      "nothing": 0.023333333333333334,
+      "pooled_risk": 0.1521859231704173
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.9455102040816328,
+      "nothing": 0.0,
+      "pooled_risk": 0.15144974458594143
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9453061224489795,
+      "nothing": 0.0,
+      "pooled_risk": 0.15126655152561888
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.9232312925170069,
+      "nothing": 0.0,
+      "pooled_risk": 0.13719927789853736
+    },
+    {
+      "seed": 1,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8525850340136053,
+      "nothing": 0.0,
+      "pooled_risk": 0.08389850793904093
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.014693877551020407,
+      "nothing": 0.98,
+      "pooled_risk": 0.0787037037037037
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.018605442176870747,
+      "nothing": 0.9733333333333334,
+      "pooled_risk": 0.07861060329067641
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.01707482993197279,
+      "nothing": 0.9733333333333334,
+      "pooled_risk": 0.08167330677290836
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.002380952380952381,
+      "nothing": 0.9966666666666667,
+      "pooled_risk": 0.08571428571428572
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.0,
+      "nothing": 1.0,
+      "pooled_risk": 0.0
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.4590136054421769,
+      "nothing": 0.4066666666666667,
+      "pooled_risk": 0.07602815857725083
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.7876870748299319,
+      "nothing": 0.0033333333333333335,
+      "pooled_risk": 0.06412470852405217
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.7237414965986395,
+      "nothing": 0.0033333333333333335,
+      "pooled_risk": 0.0571952251151424
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.6358163265306123,
+      "nothing": 0.17,
+      "pooled_risk": 0.06253677847322527
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.5073809523809523,
+      "nothing": 0.29,
+      "pooled_risk": 0.057518267748206744
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.8345238095238096,
+      "nothing": 0.043333333333333335,
+      "pooled_risk": 0.10862033829223558
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.8720748299319729,
+      "nothing": 0.0,
+      "pooled_risk": 0.10768750731307773
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.8699319727891157,
+      "nothing": 0.0,
+      "pooled_risk": 0.10603690960275258
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.851326530612245,
+      "nothing": 0.0,
+      "pooled_risk": 0.09417076191617724
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.8001020408163265,
+      "nothing": 0.0,
+      "pooled_risk": 0.07103685754368065
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.9436394557823129,
+      "nothing": 0.0,
+      "pooled_risk": 0.15135349457520816
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.9436394557823129,
+      "nothing": 0.0,
+      "pooled_risk": 0.15135349457520816
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.942278911564626,
+      "nothing": 0.0,
+      "pooled_risk": 0.15059740822293616
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.9197959183673468,
+      "nothing": 0.0,
+      "pooled_risk": 0.13608460912654388
+    },
+    {
+      "seed": 1,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8547278911564626,
+      "nothing": 0.0,
+      "pooled_risk": 0.09240319949062836
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.2661224489795918,
+      "nothing": 0.5933333333333334,
+      "pooled_risk": 0.03719325153374233
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.19088435374149662,
+      "nothing": 0.74,
+      "pooled_risk": 0.05595153243050606
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.18891156462585035,
+      "nothing": 0.74,
+      "pooled_risk": 0.05257472092185812
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.13921768707482995,
+      "nothing": 0.7966666666666666,
+      "pooled_risk": 0.053261666259467384
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.07761904761904762,
+      "nothing": 0.8666666666666667,
+      "pooled_risk": 0.04951796669588081
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.6529591836734694,
+      "nothing": 0.23666666666666666,
+      "pooled_risk": 0.06620826170755847
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.8571428571428572,
+      "nothing": 0.0,
+      "pooled_risk": 0.06353174603174604
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.851326530612245,
+      "nothing": 0.0,
+      "pooled_risk": 0.06200807063805985
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.8255102040816328,
+      "nothing": 0.0,
+      "pooled_risk": 0.05488257107540173
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.7681972789115646,
+      "nothing": 0.0,
+      "pooled_risk": 0.04516271861855214
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.2446598639455782,
+      "nothing": 0.73,
+      "pooled_risk": 0.11094119282635896
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.9027210884353742,
+      "nothing": 0.0,
+      "pooled_risk": 0.09804069329314243
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.8889115646258504,
+      "nothing": 0.0,
+      "pooled_risk": 0.08575036351113492
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.887482993197279,
+      "nothing": 0.0,
+      "pooled_risk": 0.08470029127701978
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.8419047619047619,
+      "nothing": 0.0,
+      "pooled_risk": 0.05191499676793795
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.0,
+      "nothing": 1.0,
+      "pooled_risk": 0.0
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.9326870748299321,
+      "nothing": 0.0,
+      "pooled_risk": 0.1230079136428285
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9255782312925173,
+      "nothing": 0.0,
+      "pooled_risk": 0.11682346023813024
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.9104081632653063,
+      "nothing": 0.0,
+      "pooled_risk": 0.10382574908465965
+    },
+    {
+      "seed": 2,
+      "score": "Vouch",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8220068027210884,
+      "nothing": 0.0,
+      "pooled_risk": 0.0531716803906153
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "strict_first",
+      "coverage": 0.02986394557823129,
+      "nothing": 0.94,
+      "pooled_risk": 0.08200455580865604
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "learned_start",
+      "coverage": 0.0,
+      "nothing": 1.0,
+      "pooled_risk": 0.0
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "learned_order",
+      "coverage": 0.0,
+      "nothing": 1.0,
+      "pooled_risk": 0.0
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "three_starts",
+      "coverage": 0.0064285714285714285,
+      "nothing": 0.9866666666666667,
+      "pooled_risk": 0.08994708994708994
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.05,
+      "rule": "bonferroni",
+      "coverage": 0.0017346938775510204,
+      "nothing": 0.9966666666666667,
+      "pooled_risk": 0.09803921568627451
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "strict_first",
+      "coverage": 0.4866666666666667,
+      "nothing": 0.31,
+      "pooled_risk": 0.0762510483645513
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "learned_start",
+      "coverage": 0.5687414965986395,
+      "nothing": 0.24,
+      "pooled_risk": 0.08001913761138688
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "learned_order",
+      "coverage": 0.5635034013605442,
+      "nothing": 0.24,
+      "pooled_risk": 0.07448542282851452
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "three_starts",
+      "coverage": 0.31795918367346937,
+      "nothing": 0.51,
+      "pooled_risk": 0.07937526743688489
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.1,
+      "rule": "bonferroni",
+      "coverage": 0.2120748299319728,
+      "nothing": 0.58,
+      "pooled_risk": 0.0739374498797113
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "strict_first",
+      "coverage": 0.253469387755102,
+      "nothing": 0.7166666666666667,
+      "pooled_risk": 0.1111111111111111
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "learned_start",
+      "coverage": 0.8903401360544216,
+      "nothing": 0.0,
+      "pooled_risk": 0.10433221271393643
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "learned_order",
+      "coverage": 0.8739455782312926,
+      "nothing": 0.0,
+      "pooled_risk": 0.09733789989880906
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "three_starts",
+      "coverage": 0.8664625850340136,
+      "nothing": 0.0,
+      "pooled_risk": 0.09484179948182461
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.15,
+      "rule": "bonferroni",
+      "coverage": 0.8055102040816327,
+      "nothing": 0.0,
+      "pooled_risk": 0.08322776792500633
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "strict_first",
+      "coverage": 0.16268707482993197,
+      "nothing": 0.8333333333333334,
+      "pooled_risk": 0.1674681162450345
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "learned_start",
+      "coverage": 0.9689115646258504,
+      "nothing": 0.0,
+      "pooled_risk": 0.15425121112125253
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "learned_order",
+      "coverage": 0.9668367346938775,
+      "nothing": 0.0,
+      "pooled_risk": 0.1527528583992964
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "three_starts",
+      "coverage": 0.9442176870748301,
+      "nothing": 0.0,
+      "pooled_risk": 0.1372478386167147
+    },
+    {
+      "seed": 2,
+      "score": "confidence",
+      "alpha": 0.2,
+      "rule": "bonferroni",
+      "coverage": 0.8589795918367348,
+      "nothing": 0.0,
+      "pooled_risk": 0.08596657955175417
+    }
+  ]
+}

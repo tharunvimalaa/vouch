@@ -1,0 +1,990 @@
+{
+  "horizon": 500,
+  "target": 0.05,
+  "windows": [
+    {
+      "window": 25,
+      "alarm_level": 0.4376303691275167,
+      "false_alarm_streams": 0.05125,
+      "false_alarm_ci": [
+        0.037025445367988026,
+        0.06888703814412965
+      ],
+      "first_version_false_alarm_streams": 0.41875,
+      "first_version_ci": [
+        0.3842915695112006,
+        0.45380936673586847
+      ],
+      "shifts": [
+        {
+          "condition": "blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.05,
+          "detected_within_300": 0.1,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.42
+        },
+        {
+          "condition": "blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.4,
+          "detected_within_300": 0.83,
+          "median_delay": 122.5,
+          "mean_wrong_posted_before_alarm": 11.89
+        },
+        {
+          "condition": "blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 24.0,
+          "mean_wrong_posted_before_alarm": 2.95
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.18,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.05
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.25,
+          "detected_within_300": 0.54,
+          "median_delay": 278.0,
+          "mean_wrong_posted_before_alarm": 12.73
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.91,
+          "detected_within_300": 1.0,
+          "median_delay": 39.0,
+          "mean_wrong_posted_before_alarm": 3.72
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.26,
+          "detected_within_300": 0.56,
+          "median_delay": 250.0,
+          "mean_wrong_posted_before_alarm": 15.44
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.98,
+          "detected_within_300": 1.0,
+          "median_delay": 31.5,
+          "mean_wrong_posted_before_alarm": 3.95
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 16.0,
+          "mean_wrong_posted_before_alarm": 2.21
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.05,
+          "detected_within_300": 0.08,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.19
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.1,
+          "detected_within_300": 0.32,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 15.26
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.55,
+          "detected_within_300": 0.89,
+          "median_delay": 85.0,
+          "mean_wrong_posted_before_alarm": 7.82
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.07,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.26
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.14,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.66
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.23,
+          "detected_within_300": 0.55,
+          "median_delay": 258.0,
+          "mean_wrong_posted_before_alarm": 15.73
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.0,
+          "detected_within_300": 0.01,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.49
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.02,
+          "detected_within_300": 0.11,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.86
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.17,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 20.11
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.03,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.67
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.05,
+          "detected_within_300": 0.17,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 20.09
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.34,
+          "detected_within_300": 0.67,
+          "median_delay": 169.0,
+          "mean_wrong_posted_before_alarm": 15.41
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.06,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.89
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.03,
+          "detected_within_300": 0.12,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 21.63
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.28,
+          "detected_within_300": 0.65,
+          "median_delay": 204.5,
+          "mean_wrong_posted_before_alarm": 18.24
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.5,
+          "detected_within_300": 0.83,
+          "median_delay": 100.0,
+          "mean_wrong_posted_before_alarm": 9.38
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 22.0,
+          "mean_wrong_posted_before_alarm": 1.72
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 12.0,
+          "mean_wrong_posted_before_alarm": 1.17
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.16,
+          "detected_within_300": 0.29,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 15.82
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.59,
+          "detected_within_300": 0.89,
+          "median_delay": 77.0,
+          "mean_wrong_posted_before_alarm": 6.45
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 20.0,
+          "mean_wrong_posted_before_alarm": 1.61
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.02,
+          "detected_within_300": 0.07,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.6
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.06,
+          "detected_within_300": 0.11,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 20.72
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.16,
+          "detected_within_300": 0.35,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 21.46
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.08,
+          "detected_within_300": 0.3,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.39
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.68,
+          "detected_within_300": 0.93,
+          "median_delay": 63.0,
+          "mean_wrong_posted_before_alarm": 8.21
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 19.0,
+          "mean_wrong_posted_before_alarm": 2.38
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.0,
+          "detected_within_300": 0.07,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.64
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.13,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 20.08
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.12,
+          "detected_within_300": 0.33,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 21.87
+        }
+      ]
+    },
+    {
+      "window": 50,
+      "alarm_level": 0.31142919463087243,
+      "false_alarm_streams": 0.0675,
+      "false_alarm_ci": [
+        0.051111368215379656,
+        0.08715810188946731
+      ],
+      "first_version_false_alarm_streams": 0.305,
+      "first_version_ci": [
+        0.27323914708295777,
+        0.338205487187708
+      ],
+      "shifts": [
+        {
+          "condition": "blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.11,
+          "detected_within_300": 0.28,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.44
+        },
+        {
+          "condition": "blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.55,
+          "detected_within_300": 0.92,
+          "median_delay": 92.0,
+          "mean_wrong_posted_before_alarm": 9.87
+        },
+        {
+          "condition": "blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 34.0,
+          "mean_wrong_posted_before_alarm": 3.57
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.05,
+          "detected_within_300": 0.17,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 16.61
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.32,
+          "detected_within_300": 0.67,
+          "median_delay": 156.0,
+          "mean_wrong_posted_before_alarm": 11.32
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.99,
+          "detected_within_300": 1.0,
+          "median_delay": 42.0,
+          "mean_wrong_posted_before_alarm": 2.69
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.29,
+          "detected_within_300": 0.69,
+          "median_delay": 188.5,
+          "mean_wrong_posted_before_alarm": 13.84
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.97,
+          "detected_within_300": 1.0,
+          "median_delay": 40.0,
+          "mean_wrong_posted_before_alarm": 4.19
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 21.0,
+          "mean_wrong_posted_before_alarm": 2.65
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.06,
+          "detected_within_300": 0.16,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 16.24
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.14,
+          "detected_within_300": 0.43,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 14.16
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.71,
+          "detected_within_300": 0.99,
+          "median_delay": 74.5,
+          "mean_wrong_posted_before_alarm": 6.1
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.11,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.17
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.07,
+          "detected_within_300": 0.12,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.06
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.28,
+          "detected_within_300": 0.61,
+          "median_delay": 184.0,
+          "mean_wrong_posted_before_alarm": 13.97
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.03,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.79
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.06,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.86
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.09,
+          "detected_within_300": 0.28,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.3
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.09,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.51
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.08,
+          "detected_within_300": 0.28,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.17
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.48,
+          "detected_within_300": 0.92,
+          "median_delay": 109.0,
+          "mean_wrong_posted_before_alarm": 11.23
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.07,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.66
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.06,
+          "detected_within_300": 0.22,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 22.13
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.45,
+          "detected_within_300": 0.78,
+          "median_delay": 117.5,
+          "mean_wrong_posted_before_alarm": 15.34
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.64,
+          "detected_within_300": 0.98,
+          "median_delay": 75.5,
+          "mean_wrong_posted_before_alarm": 6.74
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 32.0,
+          "mean_wrong_posted_before_alarm": 2.34
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 16.0,
+          "mean_wrong_posted_before_alarm": 1.62
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.15,
+          "detected_within_300": 0.43,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 15.22
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.83,
+          "detected_within_300": 0.99,
+          "median_delay": 53.5,
+          "mean_wrong_posted_before_alarm": 4.56
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 29.0,
+          "mean_wrong_posted_before_alarm": 2.1
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.04,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.67
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.02,
+          "detected_within_300": 0.11,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 21.4
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.2,
+          "detected_within_300": 0.48,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.63
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.17,
+          "detected_within_300": 0.41,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.17
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.85,
+          "detected_within_300": 0.98,
+          "median_delay": 54.0,
+          "mean_wrong_posted_before_alarm": 6.68
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 27.0,
+          "mean_wrong_posted_before_alarm": 3.11
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.03,
+          "detected_within_300": 0.07,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.44
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.08,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 20.77
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.23,
+          "detected_within_300": 0.55,
+          "median_delay": 267.0,
+          "mean_wrong_posted_before_alarm": 18.61
+        }
+      ]
+    },
+    {
+      "window": 100,
+      "alarm_level": 0.22494354026845637,
+      "false_alarm_streams": 0.04875,
+      "false_alarm_ci": [
+        0.03489232958885234,
+        0.06604315993690595
+      ],
+      "first_version_false_alarm_streams": 0.13375,
+      "first_version_ci": [
+        0.11092232323497839,
+        0.1593145312742532
+      ],
+      "shifts": [
+        {
+          "condition": "blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.07,
+          "detected_within_300": 0.28,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.62
+        },
+        {
+          "condition": "blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.61,
+          "detected_within_300": 0.96,
+          "median_delay": 94.0,
+          "mean_wrong_posted_before_alarm": 9.44
+        },
+        {
+          "condition": "blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 49.0,
+          "mean_wrong_posted_before_alarm": 5.34
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.21,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 16.35
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.34,
+          "detected_within_300": 0.84,
+          "median_delay": 144.0,
+          "mean_wrong_posted_before_alarm": 10.34
+        },
+        {
+          "condition": "faded",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 59.5,
+          "mean_wrong_posted_before_alarm": 3.48
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.31,
+          "detected_within_300": 0.84,
+          "median_delay": 140.0,
+          "mean_wrong_posted_before_alarm": 12.97
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 0.5,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 62.0,
+          "mean_wrong_posted_before_alarm": 6.15
+        },
+        {
+          "condition": "jpeg",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 31.0,
+          "mean_wrong_posted_before_alarm": 4.14
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.03,
+          "detected_within_300": 0.15,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.08
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.12,
+          "detected_within_300": 0.42,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 14.57
+        },
+        {
+          "condition": "low_light",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.77,
+          "detected_within_300": 1.0,
+          "median_delay": 82.5,
+          "mean_wrong_posted_before_alarm": 5.79
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.0,
+          "detected_within_300": 0.08,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.04
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.16,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.08
+        },
+        {
+          "condition": "low_resolution",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.27,
+          "detected_within_300": 0.77,
+          "median_delay": 164.5,
+          "mean_wrong_posted_before_alarm": 13.41
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.05,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 17.3
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.02,
+          "detected_within_300": 0.08,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.66
+        },
+        {
+          "condition": "mild_blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.04,
+          "detected_within_300": 0.16,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.2
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.01,
+          "detected_within_300": 0.06,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.18
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.09,
+          "detected_within_300": 0.31,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.37
+        },
+        {
+          "condition": "mild_jpeg",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.59,
+          "detected_within_300": 0.95,
+          "median_delay": 94.0,
+          "mean_wrong_posted_before_alarm": 10.54
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.02,
+          "detected_within_300": 0.08,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 20.02
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.05,
+          "detected_within_300": 0.25,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 21.46
+        },
+        {
+          "condition": "mild_rotate",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.54,
+          "detected_within_300": 0.94,
+          "median_delay": 98.5,
+          "mean_wrong_posted_before_alarm": 13.54
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.75,
+          "detected_within_300": 1.0,
+          "median_delay": 86.0,
+          "mean_wrong_posted_before_alarm": 6.41
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 0.5,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 44.0,
+          "mean_wrong_posted_before_alarm": 3.25
+        },
+        {
+          "condition": "motion_blur",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 23.0,
+          "mean_wrong_posted_before_alarm": 2.15
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.15,
+          "detected_within_300": 0.47,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 14.49
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.83,
+          "detected_within_300": 1.0,
+          "median_delay": 78.5,
+          "mean_wrong_posted_before_alarm": 5.14
+        },
+        {
+          "condition": "noise",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 40.0,
+          "mean_wrong_posted_before_alarm": 2.91
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.02,
+          "detected_within_300": 0.06,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.29
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.05,
+          "detected_within_300": 0.25,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 19.63
+        },
+        {
+          "condition": "perspective",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.18,
+          "detected_within_300": 0.66,
+          "median_delay": 191.5,
+          "mean_wrong_posted_before_alarm": 18.67
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.19,
+          "detected_within_300": 0.54,
+          "median_delay": 273.5,
+          "mean_wrong_posted_before_alarm": 16.31
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.92,
+          "detected_within_300": 1.0,
+          "median_delay": 77.0,
+          "mean_wrong_posted_before_alarm": 6.53
+        },
+        {
+          "condition": "rotate",
+          "share_degraded": 1.0,
+          "detected_within_100": 1.0,
+          "detected_within_300": 1.0,
+          "median_delay": 39.5,
+          "mean_wrong_posted_before_alarm": 4.81
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 0.25,
+          "detected_within_100": 0.03,
+          "detected_within_300": 0.05,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 18.86
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 0.5,
+          "detected_within_100": 0.02,
+          "detected_within_300": 0.05,
+          "median_delay": null,
+          "mean_wrong_posted_before_alarm": 20.99
+        },
+        {
+          "condition": "shadow",
+          "share_degraded": 1.0,
+          "detected_within_100": 0.22,
+          "detected_within_300": 0.64,
+          "median_delay": 221.0,
+          "mean_wrong_posted_before_alarm": 16.71
+        }
+      ]
+    }
+  ]
+}

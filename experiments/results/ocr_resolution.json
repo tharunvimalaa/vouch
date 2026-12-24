@@ -1,0 +1,22 @@
+[
+  {
+    "max_side": 960,
+    "mean_seconds": 2.0868336458006524,
+    "records_readable": 0.90625
+  },
+  {
+    "max_side": 1280,
+    "mean_seconds": 2.263831412710715,
+    "records_readable": 0.875
+  },
+  {
+    "max_side": 1600,
+    "mean_seconds": 2.347210518317297,
+    "records_readable": 0.84375
+  },
+  {
+    "max_side": "original",
+    "mean_seconds": 2.4194430039206054,
+    "records_readable": 0.84375
+  }
+]

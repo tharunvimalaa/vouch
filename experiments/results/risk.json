@@ -1,0 +1,2881 @@
+{
+  "delta": 0.1,
+  "calib_docs": 200,
+  "repeats": 300,
+  "ranking": {
+    "min_field_prob": {
+      "aurc": 0.054496776415155955,
+      "ci": [
+        0.02851350792283527,
+        0.08531822954794047
+      ],
+      "minus_confidence_ci": [
+        0.0,
+        0.0
+      ],
+      "minus_stumps_ci": [
+        0.0011011232882044762,
+        0.03388567475516092
+      ]
+    },
+    "logistic": {
+      "aurc": 0.052048539651598176,
+      "ci": [
+        0.02958146073602896,
+        0.07973493888633658
+      ],
+      "minus_confidence_ci": [
+        -0.023481057562807633,
+        0.017044730085664424
+      ],
+      "minus_stumps_ci": [
+        0.0016742010146506428,
+        0.027041912289270317
+      ]
+    },
+    "boosted": {
+      "aurc": 0.04434402747219381,
+      "ci": [
+        0.02712794162129012,
+        0.07047962065028121
+      ],
+      "minus_confidence_ci": [
+        -0.02713854438983243,
+        0.007350494181854083
+      ],
+      "minus_stumps_ci": [
+        -5.3591451976403755e-05,
+        0.015203134292550328
+      ]
+    },
+    "stumps": {
+      "aurc": 0.03558533250391061,
+      "ci": [
+        0.020634037712830216,
+        0.06274964894443295
+      ],
+      "minus_confidence_ci": [
+        -0.03388567475516092,
+        -0.0011011232882044873
+      ],
+      "minus_stumps_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "without_arithmetic": {
+      "aurc": 0.03950847853666837,
+      "ci": [
+        0.02341756292901338,
+        0.06288751162445592
+      ],
+      "minus_confidence_ci": [
+        -0.026379436210540765,
+        -0.0025801222194366735
+      ],
+      "minus_stumps_ci": [
+        -0.008663791123475838,
+        0.011781830719847498
+      ]
+    },
+    "without_ocr": {
+      "aurc": 0.036337178523223844,
+      "ci": [
+        0.02146281526187387,
+        0.059048109404056776
+      ],
+      "minus_confidence_ci": [
+        -0.03410851388499953,
+        -0.0013385456541603077
+      ],
+      "minus_stumps_ci": [
+        -0.005337494890032635,
+        0.0040122810185958604
+      ]
+    },
+    "without_model": {
+      "aurc": 0.049256443967856556,
+      "ci": [
+        0.02946009699986482,
+        0.0804446583318032
+      ],
+      "minus_confidence_ci": [
+        -0.023050252127660605,
+        0.018403451552427102
+      ],
+      "minus_stumps_ci": [
+        0.00521398137594992,
+        0.025334234710137824
+      ]
+    },
+    "without_rules": {
+      "aurc": 0.03555819296530227,
+      "ci": [
+        0.02068398829474064,
+        0.06247779672977426
+      ],
+      "minus_confidence_ci": [
+        -0.03382597984784105,
+        -0.0013687106459800045
+      ],
+      "minus_stumps_ci": [
+        -0.0008676076710918043,
+        0.000869062773655694
+      ]
+    },
+    "without_structure": {
+      "aurc": 0.03939047098544344,
+      "ci": [
+        0.02421905231877708,
+        0.06622137258374716
+      ],
+      "minus_confidence_ci": [
+        -0.03022696314246225,
+        0.002998801942197339
+      ],
+      "minus_stumps_ci": [
+        0.0009647091401381605,
+        0.007525368646817894
+      ]
+    }
+  },
+  "seed_0": {
+    "error_rate": 0.18120805369127516,
+    "fixed_policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 298,
+        "wrong": 54,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9876975119409839,
+          1.0
+        ],
+        "risk": 0.18120805369127516,
+        "risk_ci": [
+          0.13915959189905108,
+          0.2297250903112661
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 223,
+        "wrong": 9,
+        "coverage": 0.7483221476510067,
+        "coverage_ci": [
+          0.695046235252825,
+          0.7965854697688626
+        ],
+        "risk": 0.04035874439461883,
+        "risk_ci": [
+          0.018618005115376268,
+          0.07522847788302396
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 210,
+        "wrong": 7,
+        "coverage": 0.7046979865771812,
+        "coverage_ci": [
+          0.6493683591199493,
+          0.755903919181109
+        ],
+        "risk": 0.03333333333333333,
+        "risk_ci": [
+          0.013504795566929668,
+          0.06747065288796428
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 138,
+        "wrong": 4,
+        "coverage": 0.46308724832214765,
+        "coverage_ci": [
+          0.4054109164723494,
+          0.5215046955864453
+        ],
+        "risk": 0.028985507246376812,
+        "risk_ci": [
+          0.007952894998454332,
+          0.07255039725774272
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 219,
+        "wrong": 16,
+        "coverage": 0.7348993288590604,
+        "coverage_ci": [
+          0.6809268459750348,
+          0.7841334567874545
+        ],
+        "risk": 0.0730593607305936,
+        "risk_ci": [
+          0.04233417351307722,
+          0.11593382551021379
+        ]
+      }
+    ],
+    "resplits": [
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.663843537414966,
+        "coverage_range": [
+          0.5204081632653061,
+          0.8061224489795918
+        ],
+        "pooled_risk": 0.02628477737357176,
+        "splits_over_alpha": 0.43666666666666665,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.3454421768707483,
+        "coverage_range": [
+          0.0,
+          0.7658163265306123
+        ],
+        "pooled_risk": 0.03278849940921623,
+        "splits_over_alpha": 0.2866666666666667,
+        "splits_accepting_nothing": 0.45
+      },
+      {
+        "alpha": 0.02,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "empirical",
+        "coverage": 0.7625510204081632,
+        "coverage_range": [
+          0.673469387755102,
+          0.8367346938775511
+        ],
+        "pooled_risk": 0.03131272581292654,
+        "splits_over_alpha": 0.42,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "add_one",
+        "coverage": 0.7122108843537416,
+        "coverage_range": [
+          0.5306122448979592,
+          0.8163265306122449
+        ],
+        "pooled_risk": 0.02769950809494245,
+        "splits_over_alpha": 0.31333333333333335,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "sequential",
+        "coverage": 0.08469387755102041,
+        "coverage_range": [
+          0.0,
+          0.7250000000000001
+        ],
+        "pooled_risk": 0.050200803212851405,
+        "splits_over_alpha": 0.12,
+        "splits_accepting_nothing": 0.88
+      },
+      {
+        "alpha": 0.03,
+        "rule": "certified",
+        "coverage": 0.0027551020408163266,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.09876543209876543,
+        "splits_over_alpha": 0.0033333333333333335,
+        "splits_accepting_nothing": 0.9966666666666667
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.8191496598639456,
+        "coverage_range": [
+          0.7551020408163265,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.053772370551841545,
+        "splits_over_alpha": 0.5266666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.807278911564626,
+        "coverage_range": [
+          0.7448979591836735,
+          0.8673469387755102
+        ],
+        "pooled_risk": 0.045040869638493304,
+        "splits_over_alpha": 0.4,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "sequential",
+        "coverage": 0.38363945578231295,
+        "coverage_range": [
+          0.0,
+          0.8061224489795918
+        ],
+        "pooled_risk": 0.03493217483819488,
+        "splits_over_alpha": 0.12666666666666668,
+        "splits_accepting_nothing": 0.46
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.507517006802721,
+        "coverage_range": [
+          0.0,
+          0.8061224489795918
+        ],
+        "pooled_risk": 0.03257154346223443,
+        "splits_over_alpha": 0.14666666666666667,
+        "splits_accepting_nothing": 0.2733333333333333
+      },
+      {
+        "alpha": 0.075,
+        "rule": "empirical",
+        "coverage": 0.8574149659863944,
+        "coverage_range": [
+          0.8061224489795918,
+          0.9081632653061225
+        ],
+        "pooled_risk": 0.07759441447159632,
+        "splits_over_alpha": 0.4666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "add_one",
+        "coverage": 0.8489455782312926,
+        "coverage_range": [
+          0.7857142857142857,
+          0.8979591836734694
+        ],
+        "pooled_risk": 0.07211827396930967,
+        "splits_over_alpha": 0.43,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "sequential",
+        "coverage": 0.8088775510204083,
+        "coverage_range": [
+          0.7448979591836735,
+          0.8673469387755102
+        ],
+        "pooled_risk": 0.046045162104200836,
+        "splits_over_alpha": 0.16333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "certified",
+        "coverage": 0.8068027210884355,
+        "coverage_range": [
+          0.7448979591836735,
+          0.8678571428571429
+        ],
+        "pooled_risk": 0.04258010118043845,
+        "splits_over_alpha": 0.16666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8921428571428572,
+        "coverage_range": [
+          0.8367346938775511,
+          0.9387755102040817
+        ],
+        "pooled_risk": 0.10019444126729955,
+        "splits_over_alpha": 0.47,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8847619047619049,
+        "coverage_range": [
+          0.8362244897959185,
+          0.9387755102040817
+        ],
+        "pooled_risk": 0.09514839304936183,
+        "splits_over_alpha": 0.4,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "sequential",
+        "coverage": 0.846360544217687,
+        "coverage_range": [
+          0.7857142857142857,
+          0.8979591836734694
+        ],
+        "pooled_risk": 0.0703693284571796,
+        "splits_over_alpha": 0.17,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.8427551020408164,
+        "coverage_range": [
+          0.7857142857142857,
+          0.8979591836734694
+        ],
+        "pooled_risk": 0.06812769907575573,
+        "splits_over_alpha": 0.16666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9510544217687076,
+        "coverage_range": [
+          0.9081632653061225,
+          0.9897959183673469
+        ],
+        "pooled_risk": 0.14616787668538322,
+        "splits_over_alpha": 0.48,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9467006802721089,
+        "coverage_range": [
+          0.9081632653061225,
+          0.9795918367346939
+        ],
+        "pooled_risk": 0.14256458161175584,
+        "splits_over_alpha": 0.43,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "sequential",
+        "coverage": 0.9112244897959184,
+        "coverage_range": [
+          0.8673469387755102,
+          0.9591836734693877
+        ],
+        "pooled_risk": 0.11493094438223217,
+        "splits_over_alpha": 0.19666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.8957482993197281,
+        "coverage_range": [
+          0.8469387755102041,
+          0.9392857142857144
+        ],
+        "pooled_risk": 0.10544902221378394,
+        "splits_over_alpha": 0.06,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "empirical",
+        "coverage": 0.9975510204081632,
+        "coverage_range": [
+          0.9790816326530613,
+          1.0
+        ],
+        "pooled_risk": 0.1793507910529187,
+        "splits_over_alpha": 0.27,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "add_one",
+        "coverage": 0.9950680272108844,
+        "coverage_range": [
+          0.9591836734693877,
+          1.0
+        ],
+        "pooled_risk": 0.1779183045633225,
+        "splits_over_alpha": 0.27,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "sequential",
+        "coverage": 0.9610544217687076,
+        "coverage_range": [
+          0.9285714285714286,
+          1.0
+        ],
+        "pooled_risk": 0.15441514776145815,
+        "splits_over_alpha": 0.12,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "certified",
+        "coverage": 0.9556462585034015,
+        "coverage_range": [
+          0.9081632653061225,
+          1.0
+        ],
+        "pooled_risk": 0.14962984054669703,
+        "splits_over_alpha": 0.12,
+        "splits_accepting_nothing": 0.0
+      }
+    ],
+    "resplits_confidence": [
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.34506802721088436,
+        "coverage_range": [
+          0.1836734693877551,
+          0.7040816326530612
+        ],
+        "pooled_risk": 0.03558403154263184,
+        "splits_over_alpha": 0.57,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.10343537414965986,
+        "coverage_range": [
+          0.0,
+          0.4295918367346941
+        ],
+        "pooled_risk": 0.046695166063794806,
+        "splits_over_alpha": 0.21666666666666667,
+        "splits_accepting_nothing": 0.62
+      },
+      {
+        "alpha": 0.02,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "empirical",
+        "coverage": 0.5451020408163266,
+        "coverage_range": [
+          0.20408163265306123,
+          0.7857142857142857
+        ],
+        "pooled_risk": 0.04012230126045176,
+        "splits_over_alpha": 0.58,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "add_one",
+        "coverage": 0.37493197278911566,
+        "coverage_range": [
+          0.17346938775510204,
+          0.7448979591836735
+        ],
+        "pooled_risk": 0.03665063957180441,
+        "splits_over_alpha": 0.4666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "sequential",
+        "coverage": 0.013979591836734695,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.07542579075425791,
+        "splits_over_alpha": 0.02,
+        "splits_accepting_nothing": 0.98
+      },
+      {
+        "alpha": 0.03,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.7774149659863946,
+        "coverage_range": [
+          0.6938775510204082,
+          0.8571428571428571
+        ],
+        "pooled_risk": 0.05189009450472524,
+        "splits_over_alpha": 0.47,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.7438095238095237,
+        "coverage_range": [
+          0.6020408163265306,
+          0.8367346938775511
+        ],
+        "pooled_risk": 0.0470550576184379,
+        "splits_over_alpha": 0.4033333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "sequential",
+        "coverage": 0.10938775510204081,
+        "coverage_range": [
+          0.0,
+          0.5306122448979592
+        ],
+        "pooled_risk": 0.058768656716417914,
+        "splits_over_alpha": 0.13333333333333333,
+        "splits_accepting_nothing": 0.7866666666666666
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.08938775510204082,
+        "coverage_range": [
+          0.0,
+          0.6948979591836737
+        ],
+        "pooled_risk": 0.06126331811263318,
+        "splits_over_alpha": 0.09666666666666666,
+        "splits_accepting_nothing": 0.8666666666666667
+      },
+      {
+        "alpha": 0.075,
+        "rule": "empirical",
+        "coverage": 0.8359523809523809,
+        "coverage_range": [
+          0.7755102040816326,
+          0.8979591836734694
+        ],
+        "pooled_risk": 0.07458192619115434,
+        "splits_over_alpha": 0.3933333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "add_one",
+        "coverage": 0.826156462585034,
+        "coverage_range": [
+          0.7653061224489796,
+          0.8877551020408163
+        ],
+        "pooled_risk": 0.06957882168883034,
+        "splits_over_alpha": 0.3433333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "sequential",
+        "coverage": 0.2844557823129252,
+        "coverage_range": [
+          0.0,
+          0.8163265306122449
+        ],
+        "pooled_risk": 0.05225397584598828,
+        "splits_over_alpha": 0.08,
+        "splits_accepting_nothing": 0.32
+      },
+      {
+        "alpha": 0.075,
+        "rule": "certified",
+        "coverage": 0.5535034013605442,
+        "coverage_range": [
+          0.0,
+          0.8469387755102041
+        ],
+        "pooled_risk": 0.055552141584219256,
+        "splits_over_alpha": 0.15666666666666668,
+        "splits_accepting_nothing": 0.27666666666666667
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8748979591836735,
+        "coverage_range": [
+          0.826530612244898,
+          0.9285714285714286
+        ],
+        "pooled_risk": 0.09956457507192287,
+        "splits_over_alpha": 0.44666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8675510204081632,
+        "coverage_range": [
+          0.8163265306122449,
+          0.9183673469387755
+        ],
+        "pooled_risk": 0.09480122324159021,
+        "splits_over_alpha": 0.42333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "sequential",
+        "coverage": 0.5922448979591837,
+        "coverage_range": [
+          0.22448979591836735,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.06415116011945785,
+        "splits_over_alpha": 0.12333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.8119727891156462,
+        "coverage_range": [
+          0.7551020408163265,
+          0.8673469387755102
+        ],
+        "pooled_risk": 0.06191353887399464,
+        "splits_over_alpha": 0.08,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.947312925170068,
+        "coverage_range": [
+          0.8979591836734694,
+          0.9897959183673469
+        ],
+        "pooled_risk": 0.14717604394815267,
+        "splits_over_alpha": 0.5033333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9421428571428571,
+        "coverage_range": [
+          0.8979591836734694,
+          0.9795918367346939
+        ],
+        "pooled_risk": 0.14390411206180728,
+        "splits_over_alpha": 0.49333333333333335,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "sequential",
+        "coverage": 0.8935374149659864,
+        "coverage_range": [
+          0.8469387755102041,
+          0.9392857142857144
+        ],
+        "pooled_risk": 0.1120289303387895,
+        "splits_over_alpha": 0.20333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.8898979591836735,
+        "coverage_range": [
+          0.8367346938775511,
+          0.9387755102040817
+        ],
+        "pooled_risk": 0.10939112487100103,
+        "splits_over_alpha": 0.18666666666666668,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "empirical",
+        "coverage": 0.9976530612244897,
+        "coverage_range": [
+          0.9795918367346939,
+          1.0
+        ],
+        "pooled_risk": 0.17943472776243566,
+        "splits_over_alpha": 0.27,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "add_one",
+        "coverage": 0.9952721088435373,
+        "coverage_range": [
+          0.9591836734693877,
+          1.0
+        ],
+        "pooled_risk": 0.1780868733126004,
+        "splits_over_alpha": 0.27,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "sequential",
+        "coverage": 0.9587414965986394,
+        "coverage_range": [
+          0.9183673469387755,
+          1.0
+        ],
+        "pooled_risk": 0.154290985205946,
+        "splits_over_alpha": 0.10666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "certified",
+        "coverage": 0.9569047619047618,
+        "coverage_range": [
+          0.8979591836734694,
+          1.0
+        ],
+        "pooled_risk": 0.15536913944478015,
+        "splits_over_alpha": 0.12,
+        "splits_accepting_nothing": 0.0
+      }
+    ],
+    "aurc": {
+      "min_field_prob": 0.04136749763615248,
+      "logistic": 0.04704240921236725,
+      "boosted": 0.031123645218844836,
+      "stumps": 0.03195732116700145,
+      "without_arithmetic": 0.03974725410583895,
+      "without_ocr": 0.032887186127275155,
+      "without_model": 0.05338769700058987,
+      "without_rules": 0.032352598087482275,
+      "without_structure": 0.03270517322297225
+    }
+  },
+  "seed_1": {
+    "error_rate": 0.18791946308724833,
+    "fixed_policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 298,
+        "wrong": 56,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9876975119409839,
+          1.0
+        ],
+        "risk": 0.18791946308724833,
+        "risk_ci": [
+          0.14518732683178304,
+          0.23697993230564585
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 235,
+        "wrong": 15,
+        "coverage": 0.7885906040268457,
+        "coverage_ci": [
+          0.7377881649182452,
+          0.8335525230741462
+        ],
+        "risk": 0.06382978723404255,
+        "risk_ci": [
+          0.036161909417783675,
+          0.1030929768230468
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 217,
+        "wrong": 9,
+        "coverage": 0.7281879194630873,
+        "coverage_ci": [
+          0.6738892818971227,
+          0.7778850576359804
+        ],
+        "risk": 0.041474654377880185,
+        "risk_ci": [
+          0.01913751202913805,
+          0.07726928212153165
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 154,
+        "wrong": 6,
+        "coverage": 0.5167785234899329,
+        "coverage_ci": [
+          0.45844130171469255,
+          0.5747789011563893
+        ],
+        "risk": 0.03896103896103896,
+        "risk_ci": [
+          0.014430043979029571,
+          0.08287046791898188
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 220,
+        "wrong": 18,
+        "coverage": 0.738255033557047,
+        "coverage_ci": [
+          0.6844510933755571,
+          0.7872521277329729
+        ],
+        "risk": 0.08181818181818182,
+        "risk_ci": [
+          0.04921103878623149,
+          0.12622615570924486
+        ]
+      }
+    ],
+    "resplits": [
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.51921768707483,
+        "coverage_range": [
+          0.3260204081632653,
+          0.7653061224489796
+        ],
+        "pooled_risk": 0.029413691451031773,
+        "splits_over_alpha": 0.38,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.19904761904761906,
+        "coverage_range": [
+          0.0,
+          0.6433673469387756
+        ],
+        "pooled_risk": 0.043745727956254275,
+        "splits_over_alpha": 0.39,
+        "splits_accepting_nothing": 0.61
+      },
+      {
+        "alpha": 0.02,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "empirical",
+        "coverage": 0.6665646258503402,
+        "coverage_range": [
+          0.5,
+          0.8163265306122449
+        ],
+        "pooled_risk": 0.03393376537225085,
+        "splits_over_alpha": 0.4,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "add_one",
+        "coverage": 0.5336054421768707,
+        "coverage_range": [
+          0.30612244897959184,
+          0.7857142857142857
+        ],
+        "pooled_risk": 0.03155277919428863,
+        "splits_over_alpha": 0.37333333333333335,
+        "splits_accepting_nothing": 0.016666666666666666
+      },
+      {
+        "alpha": 0.03,
+        "rule": "sequential",
+        "coverage": 0.01010204081632653,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.08080808080808081,
+        "splits_over_alpha": 0.013333333333333334,
+        "splits_accepting_nothing": 0.9866666666666667
+      },
+      {
+        "alpha": 0.03,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.7950680272108843,
+        "coverage_range": [
+          0.7244897959183674,
+          0.8571428571428571
+        ],
+        "pooled_risk": 0.050224598930481285,
+        "splits_over_alpha": 0.47333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.7789795918367346,
+        "coverage_range": [
+          0.7142857142857143,
+          0.8469387755102041
+        ],
+        "pooled_risk": 0.04514889529298751,
+        "splits_over_alpha": 0.37666666666666665,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "sequential",
+        "coverage": 0.3331972789115646,
+        "coverage_range": [
+          0.0,
+          0.7653061224489796
+        ],
+        "pooled_risk": 0.0379746835443038,
+        "splits_over_alpha": 0.13,
+        "splits_accepting_nothing": 0.4
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.13448979591836732,
+        "coverage_range": [
+          0.0,
+          0.7760204081632653
+        ],
+        "pooled_risk": 0.060950935761254425,
+        "splits_over_alpha": 0.12333333333333334,
+        "splits_accepting_nothing": 0.8166666666666667
+      },
+      {
+        "alpha": 0.075,
+        "rule": "empirical",
+        "coverage": 0.8363265306122449,
+        "coverage_range": [
+          0.7857142857142857,
+          0.8877551020408163
+        ],
+        "pooled_risk": 0.07080689767366195,
+        "splits_over_alpha": 0.35333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "add_one",
+        "coverage": 0.8295238095238094,
+        "coverage_range": [
+          0.7755102040816326,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.06609808102345416,
+        "splits_over_alpha": 0.31333333333333335,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "sequential",
+        "coverage": 0.7223809523809525,
+        "coverage_range": [
+          0.42857142857142855,
+          0.8469387755102041
+        ],
+        "pooled_risk": 0.043695263207458326,
+        "splits_over_alpha": 0.14333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "certified",
+        "coverage": 0.6513265306122449,
+        "coverage_range": [
+          0.0,
+          0.8469387755102041
+        ],
+        "pooled_risk": 0.050498720559820354,
+        "splits_over_alpha": 0.14,
+        "splits_accepting_nothing": 0.17
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.867857142857143,
+        "coverage_range": [
+          0.8163265306122449,
+          0.9183673469387755
+        ],
+        "pooled_risk": 0.09719772682735646,
+        "splits_over_alpha": 0.39666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8602380952380951,
+        "coverage_range": [
+          0.8061224489795918,
+          0.9081632653061225
+        ],
+        "pooled_risk": 0.09113914040567792,
+        "splits_over_alpha": 0.35,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "sequential",
+        "coverage": 0.8261224489795919,
+        "coverage_range": [
+          0.775,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.06427042160737813,
+        "splits_over_alpha": 0.13333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.8217687074829932,
+        "coverage_range": [
+          0.7653061224489796,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.062417218543046354,
+        "splits_over_alpha": 0.11333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9409183673469388,
+        "coverage_range": [
+          0.8872448979591837,
+          0.9897959183673469
+        ],
+        "pooled_risk": 0.14828471243176808,
+        "splits_over_alpha": 0.44,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.933061224489796,
+        "coverage_range": [
+          0.8775510204081632,
+          0.9795918367346939
+        ],
+        "pooled_risk": 0.1431904345290172,
+        "splits_over_alpha": 0.4266666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "sequential",
+        "coverage": 0.8851700680272109,
+        "coverage_range": [
+          0.8367346938775511,
+          0.9387755102040817
+        ],
+        "pooled_risk": 0.11097448509068553,
+        "splits_over_alpha": 0.21,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.8775850340136052,
+        "coverage_range": [
+          0.826530612244898,
+          0.9387755102040817
+        ],
+        "pooled_risk": 0.10553854501763497,
+        "splits_over_alpha": 0.20333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "empirical",
+        "coverage": 0.9940476190476191,
+        "coverage_range": [
+          0.9591836734693877,
+          1.0
+        ],
+        "pooled_risk": 0.18374679213002568,
+        "splits_over_alpha": 0.36,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "add_one",
+        "coverage": 0.9906462585034014,
+        "coverage_range": [
+          0.9489795918367347,
+          1.0
+        ],
+        "pooled_risk": 0.18169957081545066,
+        "splits_over_alpha": 0.36,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "sequential",
+        "coverage": 0.955,
+        "coverage_range": [
+          0.9081632653061225,
+          1.0
+        ],
+        "pooled_risk": 0.1579228550058767,
+        "splits_over_alpha": 0.18333333333333332,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "certified",
+        "coverage": 0.9455102040816328,
+        "coverage_range": [
+          0.8979591836734694,
+          1.0
+        ],
+        "pooled_risk": 0.15144974458594143,
+        "splits_over_alpha": 0.13333333333333333,
+        "splits_accepting_nothing": 0.0
+      }
+    ],
+    "resplits_confidence": [
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.13823129251700683,
+        "coverage_range": [
+          0.0,
+          0.5821428571428572
+        ],
+        "pooled_risk": 0.07160433070866142,
+        "splits_over_alpha": 0.4066666666666667,
+        "splits_accepting_nothing": 0.5933333333333334
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.018809523809523807,
+        "coverage_range": [
+          0.0,
+          0.16377551020408174
+        ],
+        "pooled_risk": 0.0922242314647378,
+        "splits_over_alpha": 0.05333333333333334,
+        "splits_accepting_nothing": 0.9466666666666667
+      },
+      {
+        "alpha": 0.02,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "empirical",
+        "coverage": 0.3512925170068027,
+        "coverage_range": [
+          0.0,
+          0.7653061224489796
+        ],
+        "pooled_risk": 0.0575135553834237,
+        "splits_over_alpha": 0.69,
+        "splits_accepting_nothing": 0.27
+      },
+      {
+        "alpha": 0.03,
+        "rule": "add_one",
+        "coverage": 0.12789115646258503,
+        "coverage_range": [
+          0.0,
+          0.6938775510204082
+        ],
+        "pooled_risk": 0.07287234042553191,
+        "splits_over_alpha": 0.2733333333333333,
+        "splits_accepting_nothing": 0.7266666666666667
+      },
+      {
+        "alpha": 0.03,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.7324149659863946,
+        "coverage_range": [
+          0.37755102040816324,
+          0.8367346938775511
+        ],
+        "pooled_risk": 0.053034876700877726,
+        "splits_over_alpha": 0.47333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.6135374149659865,
+        "coverage_range": [
+          0.0,
+          0.8163265306122449
+        ],
+        "pooled_risk": 0.05471781793990465,
+        "splits_over_alpha": 0.4,
+        "splits_accepting_nothing": 0.13666666666666666
+      },
+      {
+        "alpha": 0.05,
+        "rule": "sequential",
+        "coverage": 0.02598639455782313,
+        "coverage_range": [
+          0.0,
+          0.2989795918367354
+        ],
+        "pooled_risk": 0.08638743455497382,
+        "splits_over_alpha": 0.06,
+        "splits_accepting_nothing": 0.94
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.018605442176870747,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.07861060329067641,
+        "splits_over_alpha": 0.02666666666666667,
+        "splits_accepting_nothing": 0.9733333333333334
+      },
+      {
+        "alpha": 0.075,
+        "rule": "empirical",
+        "coverage": 0.8128231292517007,
+        "coverage_range": [
+          0.7448979591836735,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.0744444909402854,
+        "splits_over_alpha": 0.4066666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "add_one",
+        "coverage": 0.8012925170068026,
+        "coverage_range": [
+          0.7346938775510204,
+          0.8673469387755102
+        ],
+        "pooled_risk": 0.0693607267170388,
+        "splits_over_alpha": 0.35333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "sequential",
+        "coverage": 0.14302721088435374,
+        "coverage_range": [
+          0.0,
+          0.7658163265306123
+        ],
+        "pooled_risk": 0.07063020214030916,
+        "splits_over_alpha": 0.07333333333333333,
+        "splits_accepting_nothing": 0.74
+      },
+      {
+        "alpha": 0.075,
+        "rule": "certified",
+        "coverage": 0.42017006802721096,
+        "coverage_range": [
+          0.0,
+          0.8163265306122449
+        ],
+        "pooled_risk": 0.06435683639601716,
+        "splits_over_alpha": 0.17,
+        "splits_accepting_nothing": 0.43
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8577891156462586,
+        "coverage_range": [
+          0.8061224489795918,
+          0.9183673469387755
+        ],
+        "pooled_risk": 0.09853681747888497,
+        "splits_over_alpha": 0.41,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8496258503401362,
+        "coverage_range": [
+          0.7959183673469388,
+          0.9081632653061225
+        ],
+        "pooled_risk": 0.09387885824092237,
+        "splits_over_alpha": 0.37333333333333335,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "sequential",
+        "coverage": 0.27768707482993205,
+        "coverage_range": [
+          0.0,
+          0.8571428571428571
+        ],
+        "pooled_risk": 0.08182263596276335,
+        "splits_over_alpha": 0.10666666666666667,
+        "splits_accepting_nothing": 0.44666666666666666
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.7876870748299319,
+        "coverage_range": [
+          0.7142857142857143,
+          0.8571428571428571
+        ],
+        "pooled_risk": 0.06412470852405217,
+        "splits_over_alpha": 0.18333333333333332,
+        "splits_accepting_nothing": 0.0033333333333333335
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9377210884353743,
+        "coverage_range": [
+          0.8775510204081632,
+          0.9795918367346939
+        ],
+        "pooled_risk": 0.14850012695418768,
+        "splits_over_alpha": 0.47,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9295918367346939,
+        "coverage_range": [
+          0.8673469387755102,
+          0.9795918367346939
+        ],
+        "pooled_risk": 0.1433589462129528,
+        "splits_over_alpha": 0.4266666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "sequential",
+        "coverage": 0.6440816326530613,
+        "coverage_range": [
+          0.1326530612244898,
+          0.9285714285714286
+        ],
+        "pooled_risk": 0.11005492184199409,
+        "splits_over_alpha": 0.16666666666666666,
+        "splits_accepting_nothing": 0.013333333333333334
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.8720748299319729,
+        "coverage_range": [
+          0.8163265306122449,
+          0.9285714285714286
+        ],
+        "pooled_risk": 0.10768750731307773,
+        "splits_over_alpha": 0.11666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "empirical",
+        "coverage": 0.9943197278911564,
+        "coverage_range": [
+          0.9591836734693877,
+          1.0
+        ],
+        "pooled_risk": 0.18451749734888653,
+        "splits_over_alpha": 0.36,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "add_one",
+        "coverage": 0.990748299319728,
+        "coverage_range": [
+          0.9489795918367347,
+          1.0
+        ],
+        "pooled_risk": 0.18274512496566878,
+        "splits_over_alpha": 0.36,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "sequential",
+        "coverage": 0.9458503401360544,
+        "coverage_range": [
+          0.8979591836734694,
+          1.0
+        ],
+        "pooled_risk": 0.15923475258918296,
+        "splits_over_alpha": 0.2,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "certified",
+        "coverage": 0.9436394557823129,
+        "coverage_range": [
+          0.8979591836734694,
+          1.0
+        ],
+        "pooled_risk": 0.15135349457520816,
+        "splits_over_alpha": 0.21,
+        "splits_accepting_nothing": 0.0
+      }
+    ],
+    "aurc": {
+      "min_field_prob": 0.06571267138864363,
+      "logistic": 0.05568017210255347,
+      "boosted": 0.0404239887671623,
+      "stumps": 0.03984501424071122,
+      "without_arithmetic": 0.03962037585674982,
+      "without_ocr": 0.040677800604838506,
+      "without_model": 0.05055927571368926,
+      "without_rules": 0.039297265360727064,
+      "without_structure": 0.040772053800274065
+    }
+  },
+  "seed_2": {
+    "error_rate": 0.174496644295302,
+    "fixed_policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 298,
+        "wrong": 52,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9876975119409839,
+          1.0
+        ],
+        "risk": 0.174496644295302,
+        "risk_ci": [
+          0.13315417548110345,
+          0.22244838162024122
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 244,
+        "wrong": 18,
+        "coverage": 0.8187919463087249,
+        "coverage_ci": [
+          0.7702749096887339,
+          0.8608404081009489
+        ],
+        "risk": 0.07377049180327869,
+        "risk_ci": [
+          0.04430484145039468,
+          0.11408479315376274
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 234,
+        "wrong": 17,
+        "coverage": 0.785234899328859,
+        "coverage_ci": [
+          0.7342026981016121,
+          0.8304959336686917
+        ],
+        "risk": 0.07264957264957266,
+        "risk_ci": [
+          0.04288824111402467,
+          0.11377226898491259
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 154,
+        "wrong": 7,
+        "coverage": 0.5167785234899329,
+        "coverage_ci": [
+          0.45844130171469255,
+          0.5747789011563893
+        ],
+        "risk": 0.045454545454545456,
+        "risk_ci": [
+          0.018467719055790442,
+          0.09140937878400023
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 220,
+        "wrong": 19,
+        "coverage": 0.738255033557047,
+        "coverage_ci": [
+          0.6844510933755571,
+          0.7872521277329729
+        ],
+        "risk": 0.08636363636363636,
+        "risk_ci": [
+          0.05279823874916926,
+          0.13158188079776748
+        ]
+      }
+    ],
+    "resplits": [
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.6277210884353741,
+        "coverage_range": [
+          0.5408163265306123,
+          0.7551020408163265
+        ],
+        "pooled_risk": 0.021620157138986726,
+        "splits_over_alpha": 0.35,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.324625850340136,
+        "coverage_range": [
+          0.0,
+          0.673469387755102
+        ],
+        "pooled_risk": 0.02797569153394803,
+        "splits_over_alpha": 0.16,
+        "splits_accepting_nothing": 0.47333333333333333
+      },
+      {
+        "alpha": 0.02,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "empirical",
+        "coverage": 0.6980272108843537,
+        "coverage_range": [
+          0.601530612244898,
+          0.8066326530612246
+        ],
+        "pooled_risk": 0.032306792710262155,
+        "splits_over_alpha": 0.3466666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "add_one",
+        "coverage": 0.6501020408163265,
+        "coverage_range": [
+          0.5510204081632653,
+          0.7755102040816326
+        ],
+        "pooled_risk": 0.02568932140427981,
+        "splits_over_alpha": 0.4,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "sequential",
+        "coverage": 0.03775510204081633,
+        "coverage_range": [
+          0.0,
+          0.5612244897959183
+        ],
+        "pooled_risk": 0.06396396396396396,
+        "splits_over_alpha": 0.05333333333333334,
+        "splits_accepting_nothing": 0.9433333333333334
+      },
+      {
+        "alpha": 0.03,
+        "rule": "certified",
+        "coverage": 0.0051700680272108845,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.09868421052631579,
+        "splits_over_alpha": 0.006666666666666667,
+        "splits_accepting_nothing": 0.9933333333333333
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.8119047619047618,
+        "coverage_range": [
+          0.7244897959183674,
+          0.8979591836734694
+        ],
+        "pooled_risk": 0.05198994553833264,
+        "splits_over_alpha": 0.5166666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.7839795918367347,
+        "coverage_range": [
+          0.6836734693877551,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.047030239923640936,
+        "splits_over_alpha": 0.41,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "sequential",
+        "coverage": 0.3626190476190476,
+        "coverage_range": [
+          0.0,
+          0.7556122448979592
+        ],
+        "pooled_risk": 0.03461213769815214,
+        "splits_over_alpha": 0.11,
+        "splits_accepting_nothing": 0.4166666666666667
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.19088435374149662,
+        "coverage_range": [
+          0.0,
+          0.7755102040816326
+        ],
+        "pooled_risk": 0.05595153243050606,
+        "splits_over_alpha": 0.13,
+        "splits_accepting_nothing": 0.74
+      },
+      {
+        "alpha": 0.075,
+        "rule": "empirical",
+        "coverage": 0.874591836734694,
+        "coverage_range": [
+          0.826530612244898,
+          0.9183673469387755
+        ],
+        "pooled_risk": 0.07338700268346751,
+        "splits_over_alpha": 0.45,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "add_one",
+        "coverage": 0.8659183673469389,
+        "coverage_range": [
+          0.8163265306122449,
+          0.9086734693877552
+        ],
+        "pooled_risk": 0.06791578285804069,
+        "splits_over_alpha": 0.37,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "sequential",
+        "coverage": 0.7622108843537415,
+        "coverage_range": [
+          0.4683673469387756,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.04681154893123299,
+        "splits_over_alpha": 0.14,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "certified",
+        "coverage": 0.7787414965986393,
+        "coverage_range": [
+          0.6836734693877551,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.047390259882070324,
+        "splits_over_alpha": 0.14333333333333334,
+        "splits_accepting_nothing": 0.006666666666666667
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.9031632653061225,
+        "coverage_range": [
+          0.8571428571428571,
+          0.9489795918367347
+        ],
+        "pooled_risk": 0.09742778593755884,
+        "splits_over_alpha": 0.46,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.897857142857143,
+        "coverage_range": [
+          0.8566326530612245,
+          0.9392857142857144
+        ],
+        "pooled_risk": 0.0928514603932265,
+        "splits_over_alpha": 0.42333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "sequential",
+        "coverage": 0.861734693877551,
+        "coverage_range": [
+          0.8061224489795918,
+          0.9081632653061225
+        ],
+        "pooled_risk": 0.06642984014209591,
+        "splits_over_alpha": 0.17666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.8571428571428572,
+        "coverage_range": [
+          0.8056122448979592,
+          0.9081632653061225
+        ],
+        "pooled_risk": 0.06353174603174604,
+        "splits_over_alpha": 0.18333333333333332,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9588435374149659,
+        "coverage_range": [
+          0.9183673469387755,
+          1.0
+        ],
+        "pooled_risk": 0.14512238382405107,
+        "splits_over_alpha": 0.41,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9535034013605442,
+        "coverage_range": [
+          0.9183673469387755,
+          0.9897959183673469
+        ],
+        "pooled_risk": 0.14094103378161452,
+        "splits_over_alpha": 0.39666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "sequential",
+        "coverage": 0.9185714285714285,
+        "coverage_range": [
+          0.8775510204081632,
+          0.9591836734693877
+        ],
+        "pooled_risk": 0.11153077093979116,
+        "splits_over_alpha": 0.19666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.9027210884353742,
+        "coverage_range": [
+          0.8566326530612245,
+          0.9489795918367347
+        ],
+        "pooled_risk": 0.09804069329314243,
+        "splits_over_alpha": 0.14333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "empirical",
+        "coverage": 0.9988775510204082,
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "pooled_risk": 0.17298328055300166,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "add_one",
+        "coverage": 0.9978571428571428,
+        "coverage_range": [
+          0.9795918367346939,
+          1.0
+        ],
+        "pooled_risk": 0.1725466134914954,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "sequential",
+        "coverage": 0.9713605442176871,
+        "coverage_range": [
+          0.9285714285714286,
+          1.0
+        ],
+        "pooled_risk": 0.15494782547797464,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "certified",
+        "coverage": 0.9326870748299321,
+        "coverage_range": [
+          0.8877551020408163,
+          1.0
+        ],
+        "pooled_risk": 0.1230079136428285,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      }
+    ],
+    "resplits_confidence": [
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.23037414965986394,
+        "coverage_range": [
+          0.0,
+          0.5408163265306123
+        ],
+        "pooled_risk": 0.049461095526354644,
+        "splits_over_alpha": 0.5233333333333333,
+        "splits_accepting_nothing": 0.06
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.05003401360544218,
+        "coverage_range": [
+          0.0,
+          0.41938775510204107
+        ],
+        "pooled_risk": 0.07002039428959891,
+        "splits_over_alpha": 0.17333333333333334,
+        "splits_accepting_nothing": 0.8266666666666667
+      },
+      {
+        "alpha": 0.02,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "empirical",
+        "coverage": 0.4272108843537415,
+        "coverage_range": [
+          0.19387755102040816,
+          0.6025510204081633
+        ],
+        "pooled_risk": 0.042277070063694265,
+        "splits_over_alpha": 0.47333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "add_one",
+        "coverage": 0.204421768707483,
+        "coverage_range": [
+          0.0,
+          0.5408163265306123
+        ],
+        "pooled_risk": 0.056572379367720464,
+        "splits_over_alpha": 0.5,
+        "splits_accepting_nothing": 0.5
+      },
+      {
+        "alpha": 0.03,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.6087414965986394,
+        "coverage_range": [
+          0.46938775510204084,
+          0.8168367346938776
+        ],
+        "pooled_risk": 0.05783092138347209,
+        "splits_over_alpha": 0.48,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.5372108843537415,
+        "coverage_range": [
+          0.2653061224489796,
+          0.7045918367346939
+        ],
+        "pooled_risk": 0.05210839559326327,
+        "splits_over_alpha": 0.45,
+        "splits_accepting_nothing": 0.006666666666666667
+      },
+      {
+        "alpha": 0.05,
+        "rule": "sequential",
+        "coverage": 0.07608843537414967,
+        "coverage_range": [
+          0.0,
+          0.5204081632653061
+        ],
+        "pooled_risk": 0.0657130084935181,
+        "splits_over_alpha": 0.17333333333333334,
+        "splits_accepting_nothing": 0.8266666666666667
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "empirical",
+        "coverage": 0.7914625850340137,
+        "coverage_range": [
+          0.6627551020408163,
+          0.8979591836734694
+        ],
+        "pooled_risk": 0.07735613906914779,
+        "splits_over_alpha": 0.41333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "add_one",
+        "coverage": 0.7520068027210884,
+        "coverage_range": [
+          0.5816326530612245,
+          0.888265306122449
+        ],
+        "pooled_risk": 0.07286625356189787,
+        "splits_over_alpha": 0.44666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "sequential",
+        "coverage": 0.17299319727891155,
+        "coverage_range": [
+          0.0,
+          0.6331632653061225
+        ],
+        "pooled_risk": 0.06252457727093984,
+        "splits_over_alpha": 0.08,
+        "splits_accepting_nothing": 0.5933333333333334
+      },
+      {
+        "alpha": 0.075,
+        "rule": "certified",
+        "coverage": 0.08544217687074829,
+        "coverage_range": [
+          0.0,
+          0.7040816326530612
+        ],
+        "pooled_risk": 0.10270700636942676,
+        "splits_over_alpha": 0.12,
+        "splits_accepting_nothing": 0.88
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.8842857142857142,
+        "coverage_range": [
+          0.8163265306122449,
+          0.9387755102040817
+        ],
+        "pooled_risk": 0.10100776982844835,
+        "splits_over_alpha": 0.4633333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.8734013605442177,
+        "coverage_range": [
+          0.8061224489795918,
+          0.9285714285714286
+        ],
+        "pooled_risk": 0.096463899057559,
+        "splits_over_alpha": 0.41333333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "sequential",
+        "coverage": 0.4173469387755102,
+        "coverage_range": [
+          0.19387755102040816,
+          0.8673469387755102
+        ],
+        "pooled_risk": 0.05916870415647922,
+        "splits_over_alpha": 0.1,
+        "splits_accepting_nothing": 0.0033333333333333335
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.5687414965986395,
+        "coverage_range": [
+          0.0,
+          0.8775510204081632
+        ],
+        "pooled_risk": 0.08001913761138688,
+        "splits_over_alpha": 0.17,
+        "splits_accepting_nothing": 0.24
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.9572448979591838,
+        "coverage_range": [
+          0.9183673469387755,
+          1.0
+        ],
+        "pooled_risk": 0.14646626159258075,
+        "splits_over_alpha": 0.4533333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.9513265306122449,
+        "coverage_range": [
+          0.9081632653061225,
+          0.9897959183673469
+        ],
+        "pooled_risk": 0.1422288962780221,
+        "splits_over_alpha": 0.42,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "sequential",
+        "coverage": 0.9010204081632655,
+        "coverage_range": [
+          0.8469387755102041,
+          0.9591836734693877
+        ],
+        "pooled_risk": 0.1130237825594564,
+        "splits_over_alpha": 0.20333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.8903401360544216,
+        "coverage_range": [
+          0.826530612244898,
+          0.9489795918367347
+        ],
+        "pooled_risk": 0.10433221271393643,
+        "splits_over_alpha": 0.10666666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "empirical",
+        "coverage": 0.9990476190476191,
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "pooled_risk": 0.1731240637341686,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "add_one",
+        "coverage": 0.9981632653061225,
+        "coverage_range": [
+          0.9795918367346939,
+          1.0
+        ],
+        "pooled_risk": 0.17280038165337694,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "sequential",
+        "coverage": 0.9696258503401362,
+        "coverage_range": [
+          0.9285714285714286,
+          1.0
+        ],
+        "pooled_risk": 0.15511979513803628,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "certified",
+        "coverage": 0.9689115646258504,
+        "coverage_range": [
+          0.9183673469387755,
+          1.0
+        ],
+        "pooled_risk": 0.15425121112125253,
+        "splits_over_alpha": 0.23666666666666666,
+        "splits_accepting_nothing": 0.0
+      }
+    ],
+    "aurc": {
+      "min_field_prob": 0.05641016022067176,
+      "logistic": 0.05342303763987382,
+      "boosted": 0.061484448430574296,
+      "stumps": 0.034953662104019186,
+      "without_arithmetic": 0.03915780564741632,
+      "without_ocr": 0.03544654883755787,
+      "without_model": 0.04382235918929052,
+      "without_rules": 0.035024715447697474,
+      "without_structure": 0.044694185933084
+    }
+  },
+  "boosted_trees": {
+    "error_rate": 0.3087248322147651,
+    "fixed_policies": [
+      {
+        "policy": "post everything",
+        "threshold": 0.0,
+        "posted": 298,
+        "wrong": 92,
+        "coverage": 1.0,
+        "coverage_ci": [
+          0.9876975119409839,
+          1.0
+        ],
+        "risk": 0.3087248322147651,
+        "risk_ci": [
+          0.2567312485105346,
+          0.36456980037288966
+        ]
+      },
+      {
+        "policy": "confidence > 0.9",
+        "threshold": 0.9,
+        "posted": 157,
+        "wrong": 11,
+        "coverage": 0.5268456375838926,
+        "coverage_ci": [
+          0.4684568482240051,
+          0.5846954591553029
+        ],
+        "risk": 0.07006369426751592,
+        "risk_ci": [
+          0.03549229465312938,
+          0.12190397413717524
+        ]
+      },
+      {
+        "policy": "confidence > 0.95",
+        "threshold": 0.95,
+        "posted": 121,
+        "wrong": 5,
+        "coverage": 0.40604026845637586,
+        "coverage_ci": [
+          0.3497863909468769,
+          0.4641816744674764
+        ],
+        "risk": 0.04132231404958678,
+        "risk_ci": [
+          0.013551310034428549,
+          0.0937990704658611
+        ]
+      },
+      {
+        "policy": "confidence > 0.99",
+        "threshold": 0.99,
+        "posted": 24,
+        "wrong": 1,
+        "coverage": 0.08053691275167785,
+        "coverage_ci": [
+          0.05228182970591041,
+          0.11746320936871436
+        ],
+        "risk": 0.041666666666666664,
+        "risk_ci": [
+          0.001054352445469748,
+          0.2112016834569731
+        ]
+      },
+      {
+        "policy": "arithmetic agrees",
+        "threshold": 0.5,
+        "posted": 191,
+        "wrong": 17,
+        "coverage": 0.6409395973154363,
+        "coverage_ci": [
+          0.583604712463207,
+          0.695440717944456
+        ],
+        "risk": 0.08900523560209424,
+        "risk_ci": [
+          0.05270576949565217,
+          0.13868080089799664
+        ]
+      }
+    ],
+    "resplits": [
+      {
+        "alpha": 0.02,
+        "rule": "empirical",
+        "coverage": 0.27129251700680274,
+        "coverage_range": [
+          0.0,
+          0.551530612244898
+        ],
+        "pooled_risk": 0.04187562688064193,
+        "splits_over_alpha": 0.5466666666666666,
+        "splits_accepting_nothing": 0.43666666666666665
+      },
+      {
+        "alpha": 0.02,
+        "rule": "add_one",
+        "coverage": 0.07214285714285715,
+        "coverage_range": [
+          0.0,
+          0.5005102040816327
+        ],
+        "pooled_risk": 0.058462989156058465,
+        "splits_over_alpha": 0.15,
+        "splits_accepting_nothing": 0.85
+      },
+      {
+        "alpha": 0.02,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.02,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "empirical",
+        "coverage": 0.49724489795918364,
+        "coverage_range": [
+          0.40816326530612246,
+          0.5918367346938775
+        ],
+        "pooled_risk": 0.03208153772487858,
+        "splits_over_alpha": 0.4533333333333333,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "add_one",
+        "coverage": 0.27595238095238095,
+        "coverage_range": [
+          0.0,
+          0.551530612244898
+        ],
+        "pooled_risk": 0.0415382719092814,
+        "splits_over_alpha": 0.29,
+        "splits_accepting_nothing": 0.4266666666666667
+      },
+      {
+        "alpha": 0.03,
+        "rule": "sequential",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.03,
+        "rule": "certified",
+        "coverage": 0.0,
+        "coverage_range": [
+          0.0,
+          0.0
+        ],
+        "pooled_risk": 0.0,
+        "splits_over_alpha": 0.0,
+        "splits_accepting_nothing": 1.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "empirical",
+        "coverage": 0.5639795918367347,
+        "coverage_range": [
+          0.48928571428571427,
+          0.6530612244897959
+        ],
+        "pooled_risk": 0.05090163440082022,
+        "splits_over_alpha": 0.41,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "add_one",
+        "coverage": 0.5396938775510204,
+        "coverage_range": [
+          0.4489795918367347,
+          0.6229591836734695
+        ],
+        "pooled_risk": 0.04191088422512132,
+        "splits_over_alpha": 0.36666666666666664,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "rule": "sequential",
+        "coverage": 0.2508503401360544,
+        "coverage_range": [
+          0.0,
+          0.5408163265306123
+        ],
+        "pooled_risk": 0.038372881355932205,
+        "splits_over_alpha": 0.11333333333333333,
+        "splits_accepting_nothing": 0.4633333333333333
+      },
+      {
+        "alpha": 0.05,
+        "rule": "certified",
+        "coverage": 0.23833333333333334,
+        "coverage_range": [
+          0.0,
+          0.5204081632653061
+        ],
+        "pooled_risk": 0.03710575139146568,
+        "splits_over_alpha": 0.06,
+        "splits_accepting_nothing": 0.47
+      },
+      {
+        "alpha": 0.075,
+        "rule": "empirical",
+        "coverage": 0.6189795918367348,
+        "coverage_range": [
+          0.5306122448979592,
+          0.7244897959183674
+        ],
+        "pooled_risk": 0.07627211781514452,
+        "splits_over_alpha": 0.44,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "add_one",
+        "coverage": 0.6008163265306122,
+        "coverage_range": [
+          0.5204081632653061,
+          0.6938775510204082
+        ],
+        "pooled_risk": 0.06804800724637682,
+        "splits_over_alpha": 0.33,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.075,
+        "rule": "sequential",
+        "coverage": 0.29272108843537414,
+        "coverage_range": [
+          0.0,
+          0.6020408163265306
+        ],
+        "pooled_risk": 0.054613060655356725,
+        "splits_over_alpha": 0.11333333333333333,
+        "splits_accepting_nothing": 0.46
+      },
+      {
+        "alpha": 0.075,
+        "rule": "certified",
+        "coverage": 0.5003401360544217,
+        "coverage_range": [
+          0.3979591836734694,
+          0.5918367346938775
+        ],
+        "pooled_risk": 0.038545207341944256,
+        "splits_over_alpha": 0.12333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "empirical",
+        "coverage": 0.6926190476190476,
+        "coverage_range": [
+          0.5918367346938775,
+          0.7959183673469388
+        ],
+        "pooled_risk": 0.10155674507685508,
+        "splits_over_alpha": 0.45,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "add_one",
+        "coverage": 0.6739795918367346,
+        "coverage_range": [
+          0.5714285714285714,
+          0.7857142857142857
+        ],
+        "pooled_risk": 0.0969467575069392,
+        "splits_over_alpha": 0.41,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "rule": "sequential",
+        "coverage": 0.4246938775510204,
+        "coverage_range": [
+          0.0,
+          0.6632653061224489
+        ],
+        "pooled_risk": 0.06431202947300978,
+        "splits_over_alpha": 0.13,
+        "splits_accepting_nothing": 0.24
+      },
+      {
+        "alpha": 0.1,
+        "rule": "certified",
+        "coverage": 0.09163265306122449,
+        "coverage_range": [
+          0.0,
+          0.6632653061224489
+        ],
+        "pooled_risk": 0.12843355605048257,
+        "splits_over_alpha": 0.14333333333333334,
+        "splits_accepting_nothing": 0.8566666666666667
+      },
+      {
+        "alpha": 0.15,
+        "rule": "empirical",
+        "coverage": 0.7938775510204082,
+        "coverage_range": [
+          0.7244897959183674,
+          0.8571428571428571
+        ],
+        "pooled_risk": 0.14824335904027422,
+        "splits_over_alpha": 0.4266666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "add_one",
+        "coverage": 0.7864285714285715,
+        "coverage_range": [
+          0.7142857142857143,
+          0.8571428571428571
+        ],
+        "pooled_risk": 0.14324639937718958,
+        "splits_over_alpha": 0.4066666666666667,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "sequential",
+        "coverage": 0.7092517006802722,
+        "coverage_range": [
+          0.6020408163265306,
+          0.8061224489795918
+        ],
+        "pooled_risk": 0.10886245923652407,
+        "splits_over_alpha": 0.18666666666666668,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.15,
+        "rule": "certified",
+        "coverage": 0.6938775510204083,
+        "coverage_range": [
+          0.5714285714285714,
+          0.8061224489795918
+        ],
+        "pooled_risk": 0.10715686274509804,
+        "splits_over_alpha": 0.18666666666666668,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "empirical",
+        "coverage": 0.8534353741496599,
+        "coverage_range": [
+          0.7959183673469388,
+          0.9081632653061225
+        ],
+        "pooled_risk": 0.19708261926587223,
+        "splits_over_alpha": 0.47,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "add_one",
+        "coverage": 0.8474829931972789,
+        "coverage_range": [
+          0.7857142857142857,
+          0.9081632653061225
+        ],
+        "pooled_risk": 0.19180446299566545,
+        "splits_over_alpha": 0.42333333333333334,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "sequential",
+        "coverage": 0.8018027210884353,
+        "coverage_range": [
+          0.7346938775510204,
+          0.8673469387755102
+        ],
+        "pooled_risk": 0.15445636957536163,
+        "splits_over_alpha": 0.19,
+        "splits_accepting_nothing": 0.0
+      },
+      {
+        "alpha": 0.2,
+        "rule": "certified",
+        "coverage": 0.7958163265306123,
+        "coverage_range": [
+          0.7346938775510204,
+          0.8571428571428571
+        ],
+        "pooled_risk": 0.15095952472539215,
+        "splits_over_alpha": 0.10333333333333333,
+        "splits_accepting_nothing": 0.0
+      }
+    ]
+  }
+}

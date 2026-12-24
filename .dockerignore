@@ -1,0 +1,10 @@
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src
+!samples
+!web
+web/node_modules
+web/dist
+**/__pycache__

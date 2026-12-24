@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+/data/
+/artifacts/
+/mlruns/
+mlflow.db
+node_modules/
+web/dist/
+.env
+.DS_Store
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
