@@ -94,6 +94,10 @@ make model     # trains and calibrates, about 15 minutes on an M3 GPU
 make serve     # http://127.0.0.1:8000
 ```
 
+Rebuilt this way from a clean clone on the same laptop, the data and OCR came out identical. Training is
+not bit-for-bit repeatable: the rebuilt model got 242 of 298 calibration receipts right against 244 for
+the released one, and at the 10% limit posted 247 with 12 wrong against 252 with 17 wrong.
+
 `make study` repeats every experiment. `make check` runs lint, types and tests, and `make e2e` drives
 the real app in a browser. To serve your own model in Docker:
 `VOUCH_MODEL=./artifacts/model docker compose up --build`. If port 8000 is taken, set `VOUCH_PORT`.

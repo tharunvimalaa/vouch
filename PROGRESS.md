@@ -11,11 +11,11 @@
 - [x] 13 photo faults; drift monitor corrected for repeated checking and measured on streams
 - [x] Paired ablations with intervals, failure analysis, latency, throughput and memory
 - [x] UI: evidence from similar receipts, calibration squares, review outcomes, drift distances
+- [x] Public release with a downloadable model; GitHub checks pass, including the browser test
+- [x] Data, OCR, training and calibration rebuilt from a clean clone
 
 ## Not done
 - [ ] Clean confirmation of the current rule: needs receipts not used here
-- [ ] CI has never run on GitHub: it needs a remote. Its steps pass locally
-- [ ] Full pipeline has not been retrained from a clean copy
 - [ ] No LLM or commercial OCR baseline
 
 ## Decisions
