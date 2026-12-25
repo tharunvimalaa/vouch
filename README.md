@@ -1,5 +1,7 @@
 # Vouch
 
+Vouch was developed locally in October 2026 and published to GitHub in December 2026. Git wasn't used during development, so the commit history begins at publication and doesn't reflect the original timeline.
+
 **Reads receipts, posts the ones it can stand behind, and sends the rest to a person.**
 
 Extraction models are usually right, and wrong without warning. Vouch puts a limit on that:
